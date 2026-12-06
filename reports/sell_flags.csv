@@ -1,0 +1,31 @@
+uid,source,best_role,role_score,best_role_pct,pool_size,name,age,position,club,mins,wage_per_week,cost_fee,cost_m,wage_pct_squad,flag_aging_low_output,overpaid_gap,flag_poor_fit,flagged
+37057982,squad,DM-De,-0.168,38.8,103,Teun Koopmeiners,26.0,"DM, M (C)",Man Utd,1527.0,50000.0,73000000.0,75.6,70.0,False,True,True,True
+37055843,squad,BPD-Co,0.009,39.2,74,Matthijs de Ligt,25.0,D (C),Man Utd,1768.0,125000.0,67000000.0,73.5,93.3,False,True,True,True
+2000182819,squad,BPD-Co,-1.376,4.1,74,Leny Yoro,19.0,"D (C), DM",APOEL,720.0,5500.0,47500000.0,47.786,16.7,False,False,False,False
+2000030130,squad,VOL-At,-0.595,13.3,135,João Neves,20.0,"DM, M/AM (C)",Montpellier,1179.0,1300.0,61000000.0,61.0676,6.7,False,False,False,False
+2000163799,squad,SS-At,-0.323,27.5,142,Nico Paz,20.0,"M (RL), AM (RLC)",Man Utd,456.0,1500.0,36000000.0,36.078,10.0,False,False,False,False
+29036189,squad,BPD-Co,0.164,54.1,74,Lewis Dunk,33.0,D (C),Man Utd,486.0,36000.0,3000000.0,4.872,58.3,False,False,False,False
+2000020287,squad,SS-At,0.133,61.3,142,Andreas Schjelderup,20.0,"AM (LC), ST (C)",Man Utd,1622.0,15000.0,96000000.0,96.78,30.0,False,False,False,False
+28005568,squad,VOL-At,0.209,63.7,135,Jordan Henderson,34.0,"DM, M (C)",Man Utd,1090.0,35000.0,5150000.0,6.97,51.7,False,False,False,False
+28127166,squad,CWB-At,0.264,69.2,107,Conor Bradley,21.0,D/WB/M (R),Red Bull Salzburg,1710.0,17000.0,25000000.0,25.884,36.7,False,False,False,False
+24058106,squad,BPD-Co,0.311,78.4,74,Josip Šutalo,24.0,D (C),Man Utd,1877.0,61000.0,65000000.0,68.172,80.0,False,False,False,False
+2000123586,squad,VOL-At,0.417,78.5,135,Kobbie Mainoo,19.0,"DM, M (C)",Man Utd,939.0,30500.0,42500000.0,44.086,43.3,False,False,False,False
+24060473,squad,BPD-Co,0.371,85.1,74,Joško Gvardiol,22.0,D (LC),Man Utd,1768.0,69000.0,141000000.0,144.588,83.3,False,False,False,False
+95079228,squad,VOL-At,0.58,87.4,135,Alex Scott,21.0,"WB (R), DM, M (C), AM (RC)",Man Utd,1820.0,35000.0,47500000.0,49.32,51.7,False,False,False,False
+29125334,squad,SK-Su,0.815,90.0,20,Dean Henderson,27.0,GK,Man Utd,1350.0,95000.0,62000000.0,66.94,90.0,False,False,False,False
+2000199255,squad,BPD-Co,0.527,90.5,74,João Fonseca,18.0,D (C),Man Utd,537.0,9500.0,34000000.0,34.494,23.3,False,False,False,False
+43124203,squad,VOL-At,0.688,91.9,135,Bruno Fernandes,30.0,"DM, M/AM (C)",Man Utd,1834.0,250000.0,108000000.0,121.0,100.0,False,False,False,False
+27164470,squad,CWB-At,0.775,92.5,107,Patrick Dorgu,20.0,D/WB/M/AM (L),Man Utd,463.0,1000.0,27500000.0,27.552,3.3,False,False,False,False
+86066853,squad,BPD-Co,0.562,93.2,74,Piero Hincapié,23.0,D (LC),Man Utd,1027.0,40000.0,71000000.0,73.08,63.3,False,False,False,False
+67030171,squad,SK-Su,0.818,95.0,20,David De Gea,34.0,GK,Man Utd,540.0,50000.0,13500000.0,16.1,70.0,False,False,False,False
+18097159,squad,CWB-At,0.916,95.3,107,Alexis Saelemaekers,25.0,WB/M/AM (R),Man Utd,1602.0,36000.0,78500000.0,80.372,58.3,False,False,False,False
+62246208,squad,SS-At,0.857,95.8,142,Benjamin Šeško,21.0,ST (C),Man Utd,1811.0,90000.0,114000000.0,118.68,86.7,False,False,False,False
+96102946,squad,DM-De,0.694,96.1,103,Jakub Kiwior,24.0,"D (LC), WB (L), DM",Porto,1355.0,30000.0,36500000.0,38.06,40.0,False,False,False,False
+55041623,squad,CWB-At,1.021,96.3,107,João Cancelo,30.0,"D/WB (RL), M (R)",Man Utd,1374.0,180000.0,61500000.0,70.86,96.7,False,False,False,False
+43425040,squad,CWB-At,1.029,97.2,107,Amad Diallo,22.0,"WB/M (R), AM (RLC), ST (C)",Man Utd,1202.0,16000.0,31000000.0,31.832,33.3,False,False,False,False
+2000032706,squad,WCB-Su,0.819,97.3,74,Álvaro Fernández,21.0,"D (LC), WB (L)",Man Utd,667.0,4600.0,37000000.0,37.2392,13.3,False,False,False,False
+2000010819,squad,VOL-At,0.894,98.5,135,Isak Hansen-Aarøen,20.0,"DM, M/AM (C)",Man Utd,1403.0,14000.0,49000000.0,49.728,26.7,False,False,False,False
+16202373,squad,CWB-At,1.483,99.1,107,Dominik Szoboszlai,24.0,"M (LC), AM (RLC)",Man Utd,691.0,54000.0,80500000.0,83.308,76.7,False,False,False,False
+29125343,squad,BPD-Co,1.462,100.0,74,Scott McTominay,28.0,"D (C), DM, M (C)",Man Utd,1115.0,50000.0,42000000.0,44.6,70.0,False,False,False,False
+67245235,squad,CWB-At,2.672,100.0,107,Fran García,25.0,D/WB/M/AM (L),Man Utd,630.0,34000.0,21000000.0,22.768,46.7,False,False,False,False
+2000175080,squad,SK-Su,0.843,100.0,20,Dennis Seimen,19.0,GK,Man Utd,1260.0,9000.0,58000000.0,58.468,20.0,False,False,False,False

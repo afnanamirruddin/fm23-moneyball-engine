@@ -1,0 +1,727 @@
+uid,source,role,role_score,role_pct,pool_size,name,age,position,club,mins,wage_per_week,cost_fee,cost_m
+85139014,scouting,AF-At,1.911,100.0,71,Kylian Mbappé,26.0,"AM (RL), ST (C)",Paris Saint-Germain,2056.0,975000.0,,
+29179241,scouting,AF-At,1.142,98.6,71,Erling Haaland,24.0,ST (C),Man City,2138.0,425000.0,,
+78090138,scouting,AF-At,1.022,97.2,71,Darwin Núñez,25.0,"AM (RL), ST (C)",Dortmund,1608.0,98000.0,311500000.0,316.596
+62246208,squad,AF-At,0.91,95.8,71,Benjamin Šeško,21.0,ST (C),Man Utd,1811.0,90000.0,114000000.0,118.68
+719601,scouting,AF-At,0.76,94.4,71,Robert Lewandowski,36.0,"AM (C), ST (C)",Barcelona,2154.0,210000.0,80000000.0,90.92
+93070286,scouting,AF-At,0.706,93.0,71,Alexander Isak,25.0,"AM (L), ST (C)",Newcastle,1962.0,120000.0,98000000.0,104.24
+14110660,scouting,AF-At,0.669,91.5,71,Lautaro Martínez,27.0,"AM (C), ST (C)",Inter,1941.0,200000.0,146000000.0,156.4
+98028755,scouting,AF-At,0.632,90.1,71,Mohamed Salah,32.0,"AM (RLC), ST (C)",Liverpool,2493.0,350000.0,,
+85100467,scouting,AF-At,0.597,88.7,71,Sadio Mané,32.0,"AM (RLC), ST (C)",Bayern München,1511.0,215000.0,,
+43010773,scouting,AF-At,0.563,87.3,71,Ciro Immobile,34.0,ST (C),Lazio,2083.0,125000.0,,
+62182055,scouting,AF-At,0.439,85.9,71,Dušan Vlahović,24.0,ST (C),Juventus,1899.0,235000.0,210000000.0,222.22
+67220143,scouting,AF-At,0.387,84.5,71,Mikel Oyarzábal,27.0,"AM (RLC), ST (C)",Real Sociedad,1943.0,235000.0,74000000.0,86.22
+19351309,scouting,AF-At,0.37,83.1,71,Gabriel Martinelli,23.0,"AM (RL), ST (C)",Arsenal,2132.0,145000.0,,
+37053643,scouting,AF-At,0.295,81.7,71,Gianluca Scamacca,26.0,ST (C),West Ham,2062.0,115000.0,105500000.0,111.48
+28100266,scouting,AF-At,0.288,80.3,71,Marcus Rashford,27.0,"M/AM (L), ST (C)",Bayern München,1458.0,205000.0,158000000.0,168.66
+28097985,scouting,AF-At,0.284,78.9,71,Tammy Abraham,27.0,ST (C),Roma,2232.0,140000.0,66500000.0,73.78
+37024470,scouting,AF-At,0.236,77.5,71,Memphis Depay,30.0,"AM (LC), ST (C)",Paris Saint-Germain,517.0,170000.0,73000000.0,81.84
+25042141,scouting,AF-At,0.232,76.1,71,Patrik Schick,28.0,"AM (RC), ST (C)",Real Madrid,1644.0,230000.0,84000000.0,95.96
+18083491,scouting,AF-At,0.229,74.6,71,Leon Bailey,27.0,"M/AM (RL), ST (C)",Aston Villa,1432.0,115000.0,50000000.0,55.98
+43316850,scouting,AF-At,0.218,73.2,71,Giacomo Raspadori,24.0,"AM (LC), ST (C)",Napoli,484.0,110000.0,74500000.0,80.22
+89056845,scouting,AF-At,0.217,71.8,71,Ferran Torres,24.0,"M (R), AM (RLC), ST (C)",Barcelona,1848.0,130000.0,142000000.0,148.76
+29123128,scouting,AF-At,0.2,70.4,71,Dominic Calvert-Lewin,27.0,"AM (RL), ST (C)",Man City,705.0,105000.0,28500000.0,33.96
+92020288,scouting,AF-At,0.195,69.0,71,Heung-Min Son,32.0,"M/AM (L), ST (C)",Tottenham,2018.0,210000.0,,
+19220266,scouting,AF-At,0.194,67.6,71,Gabriel Jesus,27.0,"AM (RLC), ST (C)",Arsenal,1780.0,180000.0,,
+19306929,scouting,AF-At,0.171,66.2,71,Rodrygo,24.0,"M (R), AM (RL), ST (C)",Real Madrid,1746.0,275000.0,120000000.0,134.3
+67229630,scouting,AF-At,0.164,64.8,71,Youssef En-Nesyri,27.0,"AM (L), ST (C)",Sevilla,1742.0,145000.0,53500000.0,61.04
+67295650,scouting,AF-At,0.124,63.4,71,Yeremy Pino,22.0,"AM (RLC), ST (C)",Villarreal,2272.0,135000.0,115000000.0,122.02
+29125842,scouting,AF-At,0.124,62.0,71,Jarrod Bowen,28.0,"M (RL), AM (RLC), ST (C)",Newcastle,2219.0,100000.0,68500000.0,73.7
+92051583,scouting,AF-At,0.085,60.6,71,Timo Werner,28.0,"M (L), AM (RL), ST (C)",RB Leipzig,2106.0,150000.0,67500000.0,75.3
+67269484,scouting,AF-At,0.084,59.2,71,Samuel Chukwueze,25.0,"M (R), AM (RL), ST (C)",Villarreal,1978.0,73000.0,40000000.0,43.796
+55041710,scouting,AF-At,0.081,57.7,71,Gonçalo Guedes,28.0,"M (RL), AM (RLC), ST (C)",Wolves,2165.0,90000.0,85500000.0,90.18
+13158205,scouting,AF-At,0.03,56.3,71,Victor Osimhen,26.0,ST (C),Napoli,1654.0,155000.0,156000000.0,164.06
+83111483,scouting,AF-At,0.002,54.9,71,Rafael Leão,25.0,"AM (L), ST (C)",Milan,1829.0,120000.0,231000000.0,237.24
+14043349,scouting,AF-At,-0.014,53.5,71,Ángel Correa,29.0,"M (R), AM (RLC), ST (C)",Atlético de Madrid,1634.0,100000.0,86000000.0,91.2
+37062185,scouting,AF-At,-0.03,52.1,71,Cody Gakpo,25.0,"M (L), AM (RL), ST (C)",Tottenham,1502.0,61000.0,94500000.0,97.672
+28108494,scouting,AF-At,-0.048,50.7,71,Phil Foden,24.0,"M (C), AM (RLC), ST (C)",Man City,2001.0,225000.0,,
+18007344,scouting,AF-At,-0.051,49.3,71,Romelu Lukaku,31.0,ST (C),Chelsea,1582.0,350000.0,55000000.0,73.2
+55063493,scouting,AF-At,-0.053,47.9,71,Rafa,31.0,"M (L), AM (RLC), ST (C)",Newcastle,2430.0,135000.0,,
+19024412,scouting,AF-At,-0.061,46.5,71,Neymar,32.0,"M (L), AM (LC), ST (C)",Paris Saint-Germain,1375.0,800000.0,,
+19380666,scouting,AF-At,-0.068,45.1,71,Marcos Leonardo,21.0,"AM (L), ST (C)",Ajax,1840.0,45500.0,79000000.0,81.366
+19260918,scouting,AF-At,-0.073,43.7,71,David Neres,27.0,"M/AM (RL), ST (C)",Benfica,1775.0,91000.0,47000000.0,51.732
+43425040,squad,AF-At,-0.077,42.3,71,Amad Diallo,22.0,"WB/M (R), AM (RLC), ST (C)",Man Utd,1202.0,16000.0,31000000.0,31.832
+28124579,scouting,AF-At,-0.133,40.8,71,Jamal Musiala,21.0,"M (C), AM (RLC), ST (C)",Bayern München,1690.0,300000.0,255000000.0,270.6
+18110528,scouting,AF-At,-0.158,39.4,71,Charles De Ketelaere,23.0,"M (C), AM (LC), ST (C)",Milan,1878.0,125000.0,88500000.0,95.0
+14183207,scouting,AF-At,-0.182,38.0,71,Julián Álvarez,24.0,"AM (RLC), ST (C)",Crystal Palace,1964.0,66000.0,43000000.0,46.432
+55041632,scouting,AF-At,-0.229,36.6,71,Bernardo Silva,30.0,"M/AM (RC), ST (C)",Man City,2206.0,250000.0,,
+2000020287,squad,AF-At,-0.233,35.2,71,Andreas Schjelderup,20.0,"AM (LC), ST (C)",Man Utd,1622.0,15000.0,96000000.0,96.78
+13200568,scouting,AF-At,-0.244,33.8,71,Mohammed Kudus,24.0,"M/AM (C), ST (C)",Ajax,1618.0,62000.0,120500000.0,123.724
+55083779,scouting,AF-At,-0.262,32.4,71,Diogo Jota,28.0,"AM (RL), ST (C)",Liverpool,737.0,140000.0,43500000.0,50.78
+19226741,scouting,AF-At,-0.275,31.0,71,Lucas Paquetá,27.0,"M (C), AM (RC), ST (C)",Inter,1213.0,130000.0,54000000.0,60.76
+67276482,scouting,AF-At,-0.279,29.6,71,Ander Barrenetxea,23.0,"M/AM (RL), ST (C)",Real Sociedad,2068.0,38500.0,36000000.0,38.002
+37055844,scouting,AF-At,-0.281,28.2,71,Donyell Malen,25.0,"AM (RLC), ST (C)",Dortmund,1854.0,74000.0,69000000.0,72.848
+28049320,scouting,AF-At,-0.285,26.8,71,Harry Kane,31.0,"AM (LC), ST (C)",Tottenham,2187.0,275000.0,,
+29192705,scouting,AF-At,-0.287,25.4,71,Pedro Gonçalves,26.0,"M (C), AM (RLC), ST (C)",Sporting CP,2041.0,26000.0,42000000.0,43.352
+27156352,scouting,AF-At,-0.29,23.9,71,Maurits Kjærgaard,21.0,"M/AM (C), ST (C)",Tottenham,2116.0,87000.0,91000000.0,95.524
+67086656,scouting,AF-At,-0.328,22.5,71,Antoine Griezmann,33.0,"AM (RLC), ST (C)",Atlético de Madrid,1617.0,230000.0,,
+83169822,scouting,AF-At,-0.339,21.1,71,João Félix,25.0,"AM (RLC), ST (C)",Paris Saint-Germain,1121.0,165000.0,264000000.0,272.58
+29179717,scouting,AF-At,-0.355,19.7,71,Pedro Neto,24.0,"AM (RLC), ST (C)",Wolves,2169.0,145000.0,99000000.0,106.54
+14217167,scouting,AF-At,-0.436,18.3,71,Alan Velasco,22.0,"AM (RLC), ST (C)",Lyon,1516.0,42000.0,52500000.0,54.684
+16279486,scouting,AF-At,-0.459,16.9,71,Karim Adeyemi,22.0,"AM (R), ST (C)",Dortmund,1752.0,165000.0,88000000.0,96.58
+28066083,scouting,AF-At,-0.482,15.5,71,Serge Gnabry,29.0,"M/AM (RL), ST (C)",Bayern München,737.0,275000.0,59000000.0,73.3
+7458500,scouting,AF-At,-0.488,14.1,71,Lionel Messi,37.0,"M/AM (RC), ST (C)",Paris Saint-Germain,1660.0,220000.0,,
+67115823,scouting,AF-At,-0.522,12.7,71,Gerard Moreno,32.0,"AM (RC), ST (C)",Villarreal,1919.0,44000.0,,
+14157184,scouting,AF-At,-0.581,11.3,71,Alexis Mac Allister,26.0,"DM, M/AM (C), ST (C)",Liverpool,1520.0,105000.0,51000000.0,56.46
+28054109,scouting,AF-At,-0.621,9.9,71,Raheem Sterling,30.0,"M/AM (RL), ST (C)",Chelsea,1494.0,350000.0,75000000.0,93.2
+28100207,scouting,AF-At,-0.622,8.5,71,Harvey Barnes,27.0,"M (L), AM (RLC), ST (C)",Leicester,1845.0,105000.0,68500000.0,73.96
+35011448,scouting,AF-At,-0.646,7.0,71,Thomas Müller,35.0,"M/AM (RC), ST (C)",Bayern München,1685.0,180000.0,,
+91151081,scouting,AF-At,-0.797,5.6,71,Kai Havertz,25.0,"M/AM (C), ST (C)",Chelsea,1999.0,200000.0,80000000.0,90.4
+18004457,scouting,AF-At,-0.993,4.2,71,Kevin De Bruyne,33.0,"DM, M (RLC), AM (RC), ST (C)",Man City,2014.0,250000.0,,
+76049803,scouting,AF-At,-1.066,2.8,71,Luis Díaz,27.0,"M/AM (L), ST (C)",Liverpool,905.0,250000.0,195000000.0,208.0
+85140301,scouting,AF-At,-1.215,1.4,71,Christopher Nkunku,27.0,"M/AM (RLC), ST (C)",Liverpool,1631.0,190000.0,155500000.0,165.38
+29125343,squad,BPD-Co,1.462,100.0,74,Scott McTominay,28.0,"D (C), DM, M (C)",Man Utd,1115.0,50000.0,42000000.0,44.6
+49037900,scouting,BPD-Co,0.636,98.6,74,Wesley Fofana,24.0,D (C),Chelsea,2279.0,230000.0,,
+16182894,scouting,BPD-Co,0.634,97.3,74,Dayot Upamecano,26.0,"D (C), DM",Bayern München,1699.0,275000.0,180000000.0,194.3
+85141999,scouting,BPD-Co,0.603,95.9,74,Presnel Kimpembe,29.0,D (C),Paris Saint-Germain,1953.0,165000.0,265500000.0,274.08
+13196616,scouting,BPD-Co,0.576,94.6,74,Edmond Tapsoba,25.0,D (C),Tottenham,577.0,105000.0,39000000.0,44.46
+86066853,squad,BPD-Co,0.562,93.2,74,Piero Hincapié,23.0,D (LC),Man Utd,1027.0,40000.0,71000000.0,73.08
+85075627,scouting,BPD-Co,0.555,91.9,74,Raphaël Varane,31.0,D (C),Barcelona,1444.0,325000.0,150000000.0,166.9
+2000199255,squad,BPD-Co,0.527,90.5,74,João Fonseca,18.0,D (C),Man Utd,537.0,9500.0,34000000.0,34.494
+37024025,scouting,BPD-Co,0.459,89.2,74,Virgil van Dijk,33.0,D (C),Liverpool,2443.0,250000.0,,
+85085378,scouting,BPD-Co,0.435,87.8,74,Aymeric Laporte,30.0,D (C),Man City,1879.0,175000.0,189500000.0,198.6
+92023410,scouting,BPD-Co,0.378,86.5,74,Antonio Rüdiger,31.0,D (C),Real Madrid,1292.0,210000.0,119000000.0,129.92
+24060473,squad,BPD-Co,0.371,85.1,74,Joško Gvardiol,22.0,D (LC),Man Utd,1768.0,69000.0,141000000.0,144.588
+28060397,scouting,BPD-Co,0.361,83.8,74,John Stones,30.0,"D (C), DM",Man City,1518.0,200000.0,296000000.0,306.4
+55070299,scouting,BPD-Co,0.353,82.4,74,Rúben Dias,27.0,D (C),Man City,2319.0,245000.0,,
+62191195,scouting,BPD-Co,0.345,81.1,74,Nikola Milenković,27.0,D (RC),Newcastle,1842.0,78000.0,53000000.0,57.056
+43500755,scouting,BPD-Co,0.323,79.7,74,Giorgio Scalvini,21.0,"D (C), DM",Chelsea,1092.0,88000.0,101000000.0,105.576
+24058106,squad,BPD-Co,0.311,78.4,74,Josip Šutalo,24.0,D (C),Man Utd,1877.0,61000.0,65000000.0,68.172
+78016342,scouting,BPD-Co,0.291,77.0,74,Sebastián Coates,34.0,D (C),Sporting CP,2098.0,60000.0,,
+43500130,scouting,BPD-Co,0.291,75.7,74,Diego Coppola,21.0,D (C),Hellas Verona,1890.0,15250.0,39500000.0,40.293
+19163495,scouting,BPD-Co,0.285,74.3,74,Marquinhos,30.0,"D (C), DM",Paris Saint-Germain,2091.0,275000.0,270500000.0,284.8
+89063073,scouting,BPD-Co,0.274,73.0,74,Kim Min-Jae,28.0,D (C),Paris Saint-Germain,2121.0,115000.0,81000000.0,86.98
+28108033,scouting,BPD-Co,0.266,71.6,74,Marc Guéhi,24.0,D (C),Crystal Palace,2131.0,59000.0,80000000.0,83.068
+78085068,scouting,BPD-Co,0.264,70.3,74,Ronald Araujo,25.0,"D (C), DM",Barcelona,1805.0,165000.0,116000000.0,124.58
+43252460,scouting,BPD-Co,0.257,68.9,74,Alessandro Bastoni,25.0,D (C),Inter,2134.0,89000.0,68500000.0,73.128
+49045184,scouting,BPD-Co,0.234,67.6,74,Pierre Kalulu,24.0,D (RC),Milan,2430.0,110000.0,96000000.0,101.72
+48036304,scouting,BPD-Co,0.216,66.2,74,Jules Koundé,26.0,"D (RC), WB (R)",Barcelona,1838.0,325000.0,134000000.0,150.9
+48044499,scouting,BPD-Co,0.208,64.9,74,Jean-Clair Todibo,25.0,D (C),Arsenal,2100.0,125000.0,119000000.0,125.5
+96102946,squad,BPD-Co,0.206,63.5,74,Jakub Kiwior,24.0,"D (LC), WB (L), DM",Porto,1355.0,30000.0,36500000.0,38.06
+92088306,scouting,BPD-Co,0.205,62.2,74,Nico Schlotterbeck,25.0,"D (LC), DM",Newcastle,2226.0,78000.0,88000000.0,92.056
+28097980,scouting,BPD-Co,0.201,60.8,74,Fikayo Tomori,27.0,D (C),Milan,2130.0,140000.0,161500000.0,168.78
+85051083,scouting,BPD-Co,0.201,59.5,74,Kalidou Koulibaly,33.0,D (C),Chelsea,1380.0,210000.0,39000000.0,49.92
+51054011,scouting,BPD-Co,0.195,58.1,74,Edson Álvarez,27.0,"D (C), DM, M (C)",Ajax,1869.0,73000.0,59000000.0,62.796
+48037822,scouting,BPD-Co,0.194,56.8,74,Ibrahima Konaté,25.0,"D (C), DM",Liverpool,2145.0,105000.0,50500000.0,55.96
+19273276,scouting,BPD-Co,0.185,55.4,74,Éder Militão,26.0,D (RC),Real Madrid,1980.0,275000.0,140000000.0,154.3
+29036189,squad,BPD-Co,0.164,54.1,74,Lewis Dunk,33.0,D (C),Man Utd,486.0,36000.0,3000000.0,4.872
+27066387,scouting,BPD-Co,0.142,52.7,74,Andreas Christensen,28.0,"D (RC), DM, M (C)",Napoli,1969.0,150000.0,78500000.0,86.3
+78060464,scouting,BPD-Co,0.124,51.4,74,José Giménez,29.0,"D (C), DM",Atlético de Madrid,2005.0,90000.0,27000000.0,31.68
+67197145,scouting,BPD-Co,0.111,50.0,74,Lucas Hernández,28.0,D (LC),Real Madrid,903.0,220000.0,47000000.0,58.44
+98031331,scouting,BPD-Co,0.091,48.6,74,Manuel Akanji,29.0,D (RC),Chelsea,1645.0,73000.0,93000000.0,96.796
+85075595,scouting,BPD-Co,0.071,47.3,74,Kurt Zouma,30.0,"D (RC), DM",West Ham,2515.0,110000.0,56500000.0,62.22
+49038942,scouting,BPD-Co,0.07,45.9,74,Benoît Badiashile,23.0,D (C),Monaco,2358.0,41000.0,39500000.0,41.632
+63013145,scouting,BPD-Co,0.069,44.6,74,Milan Škriniar,29.0,"D (C), DM",Inter,2185.0,180000.0,205000000.0,214.36
+45095490,scouting,BPD-Co,0.05,43.2,74,Takehiro Tomiyasu,26.0,"D (RLC), WB (RL)",Arsenal,1852.0,150000.0,182500000.0,190.3
+67217522,scouting,BPD-Co,0.02,41.9,74,Pau Torres,27.0,"D (C), DM",Villarreal,1477.0,100000.0,60500000.0,65.7
+83320135,scouting,BPD-Co,0.013,40.5,74,António Silva,21.0,D (C),Benfica,1772.0,91000.0,56500000.0,61.232
+37055843,squad,BPD-Co,0.009,39.2,74,Matthijs de Ligt,25.0,D (C),Man Utd,1768.0,125000.0,67000000.0,73.5
+49038271,scouting,BPD-Co,-0.056,37.8,74,Maxence Lacroix,24.0,"D (C), DM",Wolfsburg,1700.0,89000.0,32500000.0,37.128
+43372285,scouting,BPD-Co,-0.068,36.5,74,Caleb Okoli,23.0,D (C),Atalanta,2250.0,63000.0,50000000.0,53.276
+18091791,scouting,BPD-Co,-0.081,35.1,74,Wilfred Ndidi,28.0,"D (C), DM, M (C)",Leicester,1798.0,90000.0,31000000.0,35.68
+29115800,scouting,BPD-Co,-0.082,33.8,74,Joe Gomez,27.0,"D (RLC), DM",Liverpool,1856.0,170000.0,145500000.0,154.34
+37025551,scouting,BPD-Co,-0.097,32.4,74,Nathan Aké,29.0,"D (LC), DM",Man City,2025.0,110000.0,25500000.0,31.22
+16010162,scouting,BPD-Co,-0.098,31.1,74,David Alaba,32.0,"D (LC), WB (L), M (C)",Real Madrid,1601.0,350000.0,,
+49047065,scouting,BPD-Co,-0.138,29.7,74,Mohamed Simakan,24.0,"D (RC), WB (R), DM",Bayern München,1029.0,130000.0,58500000.0,65.26
+14130029,scouting,BPD-Co,-0.191,28.4,74,Cristian Romero,26.0,D (C),Tottenham,2122.0,175000.0,37000000.0,46.1
+14186894,scouting,BPD-Co,-0.202,27.0,74,Juan Foyth,27.0,"D (RC), DM",Liverpool,1875.0,120000.0,112500000.0,118.74
+61070563,scouting,BPD-Co,-0.21,25.7,74,Kieran Tierney,27.0,"D (RLC), WB (L)",Arsenal,1513.0,110000.0,,
+19270493,scouting,BPD-Co,-0.216,24.3,74,Bremer,27.0,D (C),Juventus,2097.0,200000.0,136500000.0,146.9
+19242094,scouting,BPD-Co,-0.249,23.0,74,Gabriel,27.0,D (C),Arsenal,2020.0,100000.0,257000000.0,262.2
+29141472,scouting,BPD-Co,-0.263,21.6,74,Benjamin White,27.0,"D (RC), DM",Arsenal,1930.0,90000.0,,
+91107360,scouting,BPD-Co,-0.281,20.3,74,Niklas Süle,29.0,"D (RC), DM",Dortmund,1213.0,165000.0,120500000.0,129.08
+37063644,scouting,BPD-Co,-0.309,18.9,74,Jurriën Timber,23.0,"D (RLC), WB (R), DM",Ajax,1907.0,76000.0,84000000.0,87.952
+55032265,scouting,BPD-Co,-0.316,17.6,74,Eric Dier,30.0,"D (C), DM",Tottenham,2511.0,105000.0,11500000.0,16.96
+19183676,scouting,BPD-Co,-0.422,16.2,74,Fabinho,31.0,"D (RC), WB (R), DM, M (C)",Liverpool,1463.0,180000.0,,
+67258817,scouting,BPD-Co,-0.432,14.9,74,Hugo Guillamón,24.0,"D (C), DM, M (C)",Valencia,1700.0,54000.0,46000000.0,48.808
+2000032706,squad,BPD-Co,-0.446,13.5,74,Álvaro Fernández,21.0,"D (LC), WB (L)",Man Utd,667.0,4600.0,37000000.0,37.2392
+83261910,scouting,BPD-Co,-0.624,12.2,74,Nuno Mendes,22.0,"D (LC), WB (L)",Paris Saint-Germain,1709.0,210000.0,,
+37064720,scouting,BPD-Co,-0.664,10.8,74,Lutsharel Geertruida,24.0,"D (RC), WB (R), DM",Tottenham,1873.0,78000.0,35000000.0,39.056
+55070285,scouting,BPD-Co,-0.736,9.5,74,João Palhinha,29.0,"D (C), DM, M (C)",Fulham,2257.0,60000.0,77000000.0,80.12
+28108035,scouting,BPD-Co,-0.992,8.1,74,Reece James,25.0,"D (RC), WB (R), DM",Chelsea,2321.0,250000.0,,
+67215284,scouting,BPD-Co,-1.117,6.8,74,Marc Cucurella,26.0,"D (LC), WB/M/AM (L)",Chelsea,1758.0,110000.0,151000000.0,156.72
+37047745,scouting,BPD-Co,-1.196,5.4,74,Frenkie de Jong,27.0,"D (C), DM, M (C)",Man City,2097.0,275000.0,216500000.0,230.8
+2000182819,squad,BPD-Co,-1.376,4.1,74,Leny Yoro,19.0,"D (C), DM",APOEL,720.0,5500.0,47500000.0,47.786
+28106491,scouting,BPD-Co,-1.459,2.7,74,Declan Rice,25.0,"D (C), DM, M (C)",West Ham,1213.0,110000.0,75500000.0,81.22
+67211760,scouting,BPD-Co,-1.481,1.4,74,Mikel Merino,28.0,"D (C), DM, M (C)",Man City,978.0,115000.0,28000000.0,33.98
+67245235,squad,CWB-At,2.672,100.0,107,Fran García,25.0,D/WB/M/AM (L),Man Utd,630.0,34000.0,21000000.0,22.768
+16202373,squad,CWB-At,1.483,99.1,107,Dominik Szoboszlai,24.0,"M (LC), AM (RLC)",Man Utd,691.0,54000.0,80500000.0,83.308
+91138280,scouting,CWB-At,1.42,98.1,107,Leroy Sané,29.0,"M (RL), AM (RLC)",Bayern München,1428.0,275000.0,106500000.0,120.8
+43425040,squad,CWB-At,1.029,97.2,107,Amad Diallo,22.0,"WB/M (R), AM (RLC), ST (C)",Man Utd,1202.0,16000.0,31000000.0,31.832
+55041623,squad,CWB-At,1.021,96.3,107,João Cancelo,30.0,"D/WB (RL), M (R)",Man Utd,1374.0,180000.0,61500000.0,70.86
+18097159,squad,CWB-At,0.916,95.3,107,Alexis Saelemaekers,25.0,WB/M/AM (R),Man Utd,1602.0,36000.0,78500000.0,80.372
+2000032706,squad,CWB-At,0.885,94.4,107,Álvaro Fernández,21.0,"D (LC), WB (L)",Man Utd,667.0,4600.0,37000000.0,37.2392
+58104594,scouting,CWB-At,0.808,93.5,107,Alexandr Golovin,28.0,M/AM (LC),Monaco,2257.0,76000.0,57000000.0,60.952
+27164470,squad,CWB-At,0.775,92.5,107,Patrick Dorgu,20.0,D/WB/M/AM (L),Man Utd,463.0,1000.0,27500000.0,27.552
+28067800,scouting,CWB-At,0.701,91.6,107,Jack Grealish,29.0,"M (RL), AM (RLC)",Real Madrid,1622.0,350000.0,141000000.0,159.2
+14043349,scouting,CWB-At,0.685,90.7,107,Ángel Correa,29.0,"M (R), AM (RLC), ST (C)",Atlético de Madrid,1634.0,100000.0,86000000.0,91.2
+18083491,scouting,CWB-At,0.657,89.7,107,Leon Bailey,27.0,"M/AM (RL), ST (C)",Aston Villa,1432.0,115000.0,50000000.0,55.98
+92020288,scouting,CWB-At,0.642,88.8,107,Heung-Min Son,32.0,"M/AM (L), ST (C)",Tottenham,2018.0,210000.0,,
+19302146,scouting,CWB-At,0.571,87.9,107,Vinícius Júnior,24.0,"M (L), AM (RL)",Man City,1903.0,300000.0,,
+67268221,scouting,CWB-At,0.537,86.9,107,Pedro Porro,25.0,D/WB/M (R),Newcastle,2136.0,125000.0,70000000.0,76.5
+28009441,scouting,CWB-At,0.524,86.0,107,Kyle Walker,34.0,D/WB (R),Barcelona,1096.0,155000.0,63000000.0,71.06
+28095342,scouting,CWB-At,0.509,85.0,107,Angeliño,28.0,D/WB/M (L),Hoffenheim,1756.0,64000.0,21000000.0,24.328
+67228634,scouting,CWB-At,0.507,84.1,107,Achraf Hakimi,26.0,"D (R), WB (RL), M (R)",Paris Saint-Germain,1940.0,250000.0,286000000.0,299.0
+18004457,scouting,CWB-At,0.506,83.2,107,Kevin De Bruyne,33.0,"DM, M (RLC), AM (RC), ST (C)",Man City,2014.0,250000.0,,
+14000219,scouting,CWB-At,0.436,82.2,107,Ángel Di María,36.0,M/AM (RLC),Juventus,1983.0,160000.0,7900000.0,16.22
+92039023,scouting,CWB-At,0.412,81.3,107,Joshua Kimmich,29.0,"D/WB (R), DM, M (C)",Bayern München,1857.0,300000.0,281000000.0,296.6
+20041862,scouting,CWB-At,0.393,80.4,107,Alphonso Davies,24.0,D/WB/M/AM (L),Bayern München,1543.0,250000.0,140000000.0,153.0
+55063493,scouting,CWB-At,0.379,79.4,107,Rafa,31.0,"M (L), AM (RLC), ST (C)",Newcastle,2430.0,135000.0,,
+19024412,scouting,CWB-At,0.371,78.5,107,Neymar,32.0,"M (L), AM (LC), ST (C)",Paris Saint-Germain,1375.0,800000.0,,
+28104124,scouting,CWB-At,0.365,77.6,107,Trent Alexander-Arnold,26.0,"D/WB (R), M (RC)",Liverpool,1658.0,185000.0,143500000.0,153.12
+67178177,scouting,CWB-At,0.357,76.6,107,José Gayà,29.0,D/WB/M/AM (L),Valencia,1890.0,58000.0,86000000.0,89.016
+53167331,scouting,CWB-At,0.345,75.7,107,Tobias Gulliksen,21.0,M/AM (LC),Nice,1764.0,8750.0,50000000.0,50.455
+28108035,scouting,CWB-At,0.314,74.8,107,Reece James,25.0,"D (RC), WB (R), DM",Chelsea,2321.0,250000.0,,
+19340940,scouting,CWB-At,0.291,73.8,107,Pepê,27.0,"M (RLC), AM (RL)",Porto,1937.0,25500.0,39500000.0,40.826
+51012751,scouting,CWB-At,0.277,72.9,107,Jesús Corona,32.0,"WB/M (R), AM (RLC)",Sevilla,1845.0,66000.0,,
+48044574,scouting,CWB-At,0.276,72.0,107,Moussa Diaby,25.0,M/AM (RL),Bayer Leverkusen,1972.0,86000.0,48000000.0,52.472
+61070563,scouting,CWB-At,0.272,71.0,107,Kieran Tierney,27.0,"D (RLC), WB (L)",Arsenal,1513.0,110000.0,,
+28100266,scouting,CWB-At,0.266,70.1,107,Marcus Rashford,27.0,"M/AM (L), ST (C)",Bayern München,1458.0,205000.0,158000000.0,168.66
+28127166,squad,CWB-At,0.264,69.2,107,Conor Bradley,21.0,D/WB/M (R),Red Bull Salzburg,1710.0,17000.0,25000000.0,25.884
+37063644,scouting,CWB-At,0.255,68.2,107,Jurriën Timber,23.0,"D (RLC), WB (R), DM",Ajax,1907.0,76000.0,84000000.0,87.952
+43426047,scouting,CWB-At,0.25,67.3,107,Destiny Udogie,22.0,D/WB/M (L),Tottenham,1959.0,165000.0,227000000.0,235.58
+61043456,scouting,CWB-At,0.227,66.4,107,Andrew Robertson,30.0,D/WB/M (L),Liverpool,1697.0,160000.0,144500000.0,152.82
+85140178,scouting,CWB-At,0.225,65.4,107,Ousmane Dembélé,27.0,M/AM (RL),Barcelona,1543.0,350000.0,127000000.0,145.2
+43161651,scouting,CWB-At,0.212,64.5,107,Federico Chiesa,27.0,M/AM (RL),Juventus,1655.0,190000.0,239500000.0,249.38
+28113828,scouting,CWB-At,0.2,63.6,107,Jeremie Frimpong,24.0,"D/WB (RL), M (R)",Bayer Leverkusen,2184.0,85000.0,55000000.0,59.42
+83137935,scouting,CWB-At,0.188,62.6,107,Francisco Trincão,25.0,"M (R), AM (RL)",Sporting CP,1678.0,29000.0,54500000.0,56.008
+37052843,scouting,CWB-At,0.175,61.7,107,Denzel Dumfries,28.0,D/WB/M (R),Inter,1954.0,98000.0,82000000.0,87.096
+7458500,scouting,CWB-At,0.17,60.7,107,Lionel Messi,37.0,"M/AM (RC), ST (C)",Paris Saint-Germain,1660.0,220000.0,,
+55041632,scouting,CWB-At,0.142,59.8,107,Bernardo Silva,30.0,"M/AM (RC), ST (C)",Man City,2206.0,250000.0,,
+36096824,scouting,CWB-At,0.13,58.9,107,Kostas Tsimikas,28.0,D/WB/M (L),Liverpool,1273.0,170000.0,38000000.0,46.84
+83261910,scouting,CWB-At,0.114,57.9,107,Nuno Mendes,22.0,"D (LC), WB (L)",Paris Saint-Germain,1709.0,210000.0,,
+95079228,squad,CWB-At,0.113,57.0,107,Alex Scott,21.0,"WB (R), DM, M (C), AM (RC)",Man Utd,1820.0,35000.0,47500000.0,49.32
+29173977,scouting,CWB-At,0.101,56.1,107,Max Aarons,25.0,"D (RL), WB (R)",Man City,2492.0,130000.0,,
+37062185,scouting,CWB-At,0.086,55.1,107,Cody Gakpo,25.0,"M (L), AM (RL), ST (C)",Tottenham,1502.0,61000.0,94500000.0,97.672
+19409448,scouting,CWB-At,0.083,54.2,107,Vanderson,23.0,D/WB/M (R),Juventus,1952.0,120000.0,63000000.0,69.24
+85133751,scouting,CWB-At,0.081,53.3,107,Ferland Mendy,29.0,"D (RL), WB (L)",Real Madrid,632.0,155000.0,45000000.0,53.06
+72051281,scouting,CWB-At,0.049,52.3,107,Giovanni Reyna,22.0,M/AM (LC),Dortmund,1934.0,69000.0,82000000.0,85.588
+45095490,scouting,CWB-At,0.043,51.4,107,Takehiro Tomiyasu,26.0,"D (RLC), WB (RL)",Arsenal,1852.0,150000.0,182500000.0,190.3
+18027198,scouting,CWB-At,0.016,50.5,107,Yannick Carrasco,31.0,"WB (L), M/AM (RL)",Atlético de Madrid,1507.0,140000.0,123000000.0,130.28
+67199158,scouting,CWB-At,0.01,49.5,107,Brais Méndez,28.0,M/AM (RC),Real Sociedad,1792.0,33000.0,45000000.0,46.716
+28115792,scouting,CWB-At,0.009,48.6,107,Neco Williams,23.0,"D/WB (RL), M/AM (R)",Bournemouth,1863.0,59000.0,41000000.0,44.068
+43252226,scouting,CWB-At,-0.008,47.7,107,Luca Pellegrini,25.0,D/WB/M (L),Juventus,1735.0,275000.0,68500000.0,82.8
+29125842,scouting,CWB-At,-0.044,46.7,107,Jarrod Bowen,28.0,"M (RL), AM (RLC), ST (C)",Newcastle,2219.0,100000.0,68500000.0,73.7
+78074594,scouting,CWB-At,-0.047,45.8,107,Federico Valverde,26.0,"DM, M (RC), AM (R)",Real Madrid,1613.0,350000.0,169000000.0,187.2
+67047092,scouting,CWB-At,-0.086,44.9,107,Koke,33.0,"DM, M (RLC)",Atlético de Madrid,1791.0,120000.0,34000000.0,40.24
+29128536,scouting,CWB-At,-0.09,43.9,107,Ben Chilwell,28.0,D/WB (L),Chelsea,1692.0,210000.0,297500000.0,308.42
+92074020,scouting,CWB-At,-0.09,43.0,107,Christian Pulisic,26.0,"WB (R), M (RL), AM (RLC)",RB Leipzig,1400.0,100000.0,79500000.0,84.7
+19183676,scouting,CWB-At,-0.111,42.1,107,Fabinho,31.0,"D (RC), WB (R), DM, M (C)",Liverpool,1463.0,180000.0,,
+48036304,scouting,CWB-At,-0.118,41.1,107,Jules Koundé,26.0,"D (RC), WB (R)",Barcelona,1838.0,325000.0,134000000.0,150.9
+43295814,scouting,CWB-At,-0.128,40.2,107,Dejan Kulusevski,24.0,"M (R), AM (RC)",Tottenham,2018.0,175000.0,151000000.0,160.1
+67211695,scouting,CWB-At,-0.136,39.3,107,Theo Hernández,27.0,D/WB/M (L),Milan,2133.0,140000.0,285500000.0,292.78
+19306929,scouting,CWB-At,-0.137,38.3,107,Rodrygo,24.0,"M (R), AM (RL), ST (C)",Real Madrid,1746.0,275000.0,120000000.0,134.3
+89056845,scouting,CWB-At,-0.146,37.4,107,Ferran Torres,24.0,"M (R), AM (RLC), ST (C)",Barcelona,1848.0,130000.0,142000000.0,148.76
+55041710,scouting,CWB-At,-0.15,36.4,107,Gonçalo Guedes,28.0,"M (RL), AM (RLC), ST (C)",Wolves,2165.0,90000.0,85500000.0,90.18
+67276230,scouting,CWB-At,-0.156,35.5,107,Nico Williams,22.0,M/AM (RL),Athletic Club,2068.0,29500.0,91000000.0,92.534
+91195878,scouting,CWB-At,-0.16,34.6,107,Luca Netz,21.0,D/WB/M (L),Gladbach,1165.0,44500.0,5200000.0,7.514
+71101331,scouting,CWB-At,-0.183,33.6,107,Mykhaylo Mudryk,24.0,"M (L), AM (RLC)",Shakhtar,1677.0,5000.0,95000000.0,95.26
+16010162,scouting,CWB-At,-0.24,32.7,107,David Alaba,32.0,"D (LC), WB (L), M (C)",Real Madrid,1601.0,350000.0,,
+71081391,scouting,CWB-At,-0.245,31.8,107,Oleksandr Zinchenko,28.0,"D/WB (L), DM, M/AM (RLC)",Arsenal,1725.0,120000.0,193000000.0,199.24
+67269484,scouting,CWB-At,-0.258,30.8,107,Samuel Chukwueze,25.0,"M (R), AM (RL), ST (C)",Villarreal,1978.0,73000.0,40000000.0,43.796
+19260918,scouting,CWB-At,-0.26,29.9,107,David Neres,27.0,"M/AM (RL), ST (C)",Benfica,1775.0,91000.0,47000000.0,51.732
+67196198,scouting,CWB-At,-0.261,29.0,107,Marcos Llorente,29.0,"WB (R), DM, M (RC), AM (C)",Atlético de Madrid,1675.0,135000.0,73000000.0,80.02
+35011448,scouting,CWB-At,-0.277,28.0,107,Thomas Müller,35.0,"M/AM (RC), ST (C)",Bayern München,1685.0,180000.0,,
+28100207,scouting,CWB-At,-0.333,27.1,107,Harvey Barnes,27.0,"M (L), AM (RLC), ST (C)",Leicester,1845.0,105000.0,68500000.0,73.96
+28093567,scouting,CWB-At,-0.343,26.2,107,James Maddison,28.0,"M (LC), AM (RLC)",Leicester,2300.0,110000.0,46000000.0,51.72
+28066083,scouting,CWB-At,-0.346,25.2,107,Serge Gnabry,29.0,"M/AM (RL), ST (C)",Bayern München,737.0,275000.0,59000000.0,73.3
+37064720,scouting,CWB-At,-0.359,24.3,107,Lutsharel Geertruida,24.0,"D (RC), WB (R), DM",Tottenham,1873.0,78000.0,35000000.0,39.056
+85028014,scouting,CWB-At,-0.388,23.4,107,Paul Pogba,31.0,"DM, M/AM (LC)",Juventus,1872.0,170000.0,,
+2000163799,squad,CWB-At,-0.398,22.4,107,Nico Paz,20.0,"M (RL), AM (RLC)",Man Utd,456.0,1500.0,36000000.0,36.078
+29141472,scouting,CWB-At,-0.399,21.5,107,Benjamin White,27.0,"D (RC), DM",Arsenal,1930.0,90000.0,,
+37025551,scouting,CWB-At,-0.456,20.6,107,Nathan Aké,29.0,"D (LC), DM",Man City,2025.0,110000.0,25500000.0,31.22
+67215284,scouting,CWB-At,-0.508,19.6,107,Marc Cucurella,26.0,"D (LC), WB/M/AM (L)",Chelsea,1758.0,110000.0,151000000.0,156.72
+85140301,scouting,CWB-At,-0.531,18.7,107,Christopher Nkunku,27.0,"M/AM (RLC), ST (C)",Liverpool,1631.0,190000.0,155500000.0,165.38
+28054109,scouting,CWB-At,-0.584,17.8,107,Raheem Sterling,30.0,"M/AM (RL), ST (C)",Chelsea,1494.0,350000.0,75000000.0,93.2
+92051583,scouting,CWB-At,-0.628,16.8,107,Timo Werner,28.0,"M (L), AM (RL), ST (C)",RB Leipzig,2106.0,150000.0,67500000.0,75.3
+49047065,scouting,CWB-At,-0.643,15.9,107,Mohamed Simakan,24.0,"D (RC), WB (R), DM",Bayern München,1029.0,130000.0,58500000.0,65.26
+24060473,squad,CWB-At,-0.729,15.0,107,Joško Gvardiol,22.0,D (LC),Man Utd,1768.0,69000.0,141000000.0,144.588
+96102946,squad,CWB-At,-0.761,14.0,107,Jakub Kiwior,24.0,"D (LC), WB (L), DM",Porto,1355.0,30000.0,36500000.0,38.06
+49045184,scouting,CWB-At,-0.762,13.1,107,Pierre Kalulu,24.0,D (RC),Milan,2430.0,110000.0,96000000.0,101.72
+62191195,scouting,CWB-At,-0.764,12.1,107,Nikola Milenković,27.0,D (RC),Newcastle,1842.0,78000.0,53000000.0,57.056
+67276482,scouting,CWB-At,-0.784,11.2,107,Ander Barrenetxea,23.0,"M/AM (RL), ST (C)",Real Sociedad,2068.0,38500.0,36000000.0,38.002
+86066853,squad,CWB-At,-0.804,10.3,107,Piero Hincapié,23.0,D (LC),Man Utd,1027.0,40000.0,71000000.0,73.08
+76049803,scouting,CWB-At,-0.817,9.3,107,Luis Díaz,27.0,"M/AM (L), ST (C)",Liverpool,905.0,250000.0,195000000.0,208.0
+91107360,scouting,CWB-At,-0.921,8.4,107,Niklas Süle,29.0,"D (RC), DM",Dortmund,1213.0,165000.0,120500000.0,129.08
+29115800,scouting,CWB-At,-0.951,7.5,107,Joe Gomez,27.0,"D (RLC), DM",Liverpool,1856.0,170000.0,145500000.0,154.34
+67197145,scouting,CWB-At,-0.97,6.5,107,Lucas Hernández,28.0,D (LC),Real Madrid,903.0,220000.0,47000000.0,58.44
+92088306,scouting,CWB-At,-1.063,5.6,107,Nico Schlotterbeck,25.0,"D (LC), DM",Newcastle,2226.0,78000.0,88000000.0,92.056
+19273276,scouting,CWB-At,-1.092,4.7,107,Éder Militão,26.0,D (RC),Real Madrid,1980.0,275000.0,140000000.0,154.3
+14186894,scouting,CWB-At,-1.203,3.7,107,Juan Foyth,27.0,"D (RC), DM",Liverpool,1875.0,120000.0,112500000.0,118.74
+98031331,scouting,CWB-At,-1.241,2.8,107,Manuel Akanji,29.0,D (RC),Chelsea,1645.0,73000.0,93000000.0,96.796
+27066387,scouting,CWB-At,-1.309,1.9,107,Andreas Christensen,28.0,"D (RC), DM, M (C)",Napoli,1969.0,150000.0,78500000.0,86.3
+85075595,scouting,CWB-At,-1.325,0.9,107,Kurt Zouma,30.0,"D (RC), DM",West Ham,2515.0,110000.0,56500000.0,62.22
+16182894,scouting,DM-De,1.13,100.0,103,Dayot Upamecano,26.0,"D (C), DM",Bayern München,1699.0,275000.0,180000000.0,194.3
+29125343,squad,DM-De,0.973,99.0,103,Scott McTominay,28.0,"D (C), DM, M (C)",Man Utd,1115.0,50000.0,42000000.0,44.6
+71081391,scouting,DM-De,0.776,98.1,103,Oleksandr Zinchenko,28.0,"D/WB (L), DM, M/AM (RLC)",Arsenal,1725.0,120000.0,193000000.0,199.24
+43500755,scouting,DM-De,0.711,97.1,103,Giorgio Scalvini,21.0,"D (C), DM",Chelsea,1092.0,88000.0,101000000.0,105.576
+96102946,squad,DM-De,0.694,96.1,103,Jakub Kiwior,24.0,"D (LC), WB (L), DM",Porto,1355.0,30000.0,36500000.0,38.06
+48042326,scouting,DM-De,0.645,95.1,103,Aurélien Tchouameni,24.0,"DM, M (C)",Real Madrid,1875.0,350000.0,184000000.0,202.2
+27066387,scouting,DM-De,0.623,94.2,103,Andreas Christensen,28.0,"D (RC), DM, M (C)",Napoli,1969.0,150000.0,78500000.0,86.3
+27010680,scouting,DM-De,0.607,93.2,103,Christian Eriksen,32.0,"DM, M/AM (C)",Al-Nassr (KSA),2143.0,130000.0,,
+51054011,scouting,DM-De,0.58,92.2,103,Edson Álvarez,27.0,"D (C), DM, M (C)",Ajax,1869.0,73000.0,59000000.0,62.796
+48037822,scouting,DM-De,0.557,91.3,103,Ibrahima Konaté,25.0,"D (C), DM",Liverpool,2145.0,105000.0,50500000.0,55.96
+19163495,scouting,DM-De,0.55,90.3,103,Marquinhos,30.0,"D (C), DM",Paris Saint-Germain,2091.0,275000.0,270500000.0,284.8
+67258817,scouting,DM-De,0.527,89.3,103,Hugo Guillamón,24.0,"D (C), DM, M (C)",Valencia,1700.0,54000.0,46000000.0,48.808
+78085068,scouting,DM-De,0.515,88.3,103,Ronald Araujo,25.0,"D (C), DM",Barcelona,1805.0,165000.0,116000000.0,124.58
+37025551,scouting,DM-De,0.489,87.4,103,Nathan Aké,29.0,"D (LC), DM",Man City,2025.0,110000.0,25500000.0,31.22
+49038271,scouting,DM-De,0.48,86.4,103,Maxence Lacroix,24.0,"D (C), DM",Wolfsburg,1700.0,89000.0,32500000.0,37.128
+78060464,scouting,DM-De,0.48,85.4,103,José Giménez,29.0,"D (C), DM",Atlético de Madrid,2005.0,90000.0,27000000.0,31.68
+92088306,scouting,DM-De,0.479,84.5,103,Nico Schlotterbeck,25.0,"D (LC), DM",Newcastle,2226.0,78000.0,88000000.0,92.056
+43139595,scouting,DM-De,0.474,83.5,103,Nicolò Barella,27.0,"DM, M (C)",Inter,1877.0,175000.0,195000000.0,204.1
+19371031,scouting,DM-De,0.468,82.5,103,João Gomes,23.0,"DM, M (C)",Real Madrid,877.0,92000.0,24500000.0,29.284
+85075595,scouting,DM-De,0.466,81.6,103,Kurt Zouma,30.0,"D (RC), DM",West Ham,2515.0,110000.0,56500000.0,62.22
+62201068,scouting,DM-De,0.459,80.6,103,Ivan Ilić,23.0,"DM, M/AM (C)",Atlético de Madrid,1605.0,57000.0,53500000.0,56.464
+37063644,scouting,DM-De,0.447,79.6,103,Jurriën Timber,23.0,"D (RLC), WB (R), DM",Ajax,1907.0,76000.0,84000000.0,87.952
+28060397,scouting,DM-De,0.4,78.6,103,John Stones,30.0,"D (C), DM",Man City,1518.0,200000.0,296000000.0,306.4
+67217522,scouting,DM-De,0.399,77.7,103,Pau Torres,27.0,"D (C), DM",Villarreal,1477.0,100000.0,60500000.0,65.7
+67246385,scouting,DM-De,0.358,76.7,103,Martín Zubimendi,25.0,"DM, M (C)",Real Madrid,506.0,93000.0,43000000.0,47.836
+29141472,scouting,DM-De,0.352,75.7,103,Benjamin White,27.0,"D (RC), DM",Arsenal,1930.0,90000.0,,
+29115800,scouting,DM-De,0.331,74.8,103,Joe Gomez,27.0,"D (RLC), DM",Liverpool,1856.0,170000.0,145500000.0,154.34
+18091791,scouting,DM-De,0.327,73.8,103,Wilfred Ndidi,28.0,"D (C), DM, M (C)",Leicester,1798.0,90000.0,31000000.0,35.68
+55032265,scouting,DM-De,0.317,72.8,103,Eric Dier,30.0,"D (C), DM",Tottenham,2511.0,105000.0,11500000.0,16.96
+19183676,scouting,DM-De,0.297,71.8,103,Fabinho,31.0,"D (RC), WB (R), DM, M (C)",Liverpool,1463.0,180000.0,,
+49047065,scouting,DM-De,0.291,70.9,103,Mohamed Simakan,24.0,"D (RC), WB (R), DM",Bayern München,1029.0,130000.0,58500000.0,65.26
+78074594,scouting,DM-De,0.284,69.9,103,Federico Valverde,26.0,"DM, M (RC), AM (R)",Real Madrid,1613.0,350000.0,169000000.0,187.2
+43269242,scouting,DM-De,0.281,68.9,103,Tommaso Pobega,25.0,"DM, M (C)",Milan,2032.0,78000.0,28000000.0,32.056
+24016529,scouting,DM-De,0.273,68.0,103,Marcelo Brozović,32.0,"DM, M (C)",Inter,1719.0,185000.0,,
+14186894,scouting,DM-De,0.249,67.0,103,Juan Foyth,27.0,"D (RC), DM",Liverpool,1875.0,120000.0,112500000.0,118.74
+63013145,scouting,DM-De,0.248,66.0,103,Milan Škriniar,29.0,"D (C), DM",Inter,2185.0,180000.0,205000000.0,214.36
+91107360,scouting,DM-De,0.243,65.0,103,Niklas Süle,29.0,"D (RC), DM",Dortmund,1213.0,165000.0,120500000.0,129.08
+83174762,scouting,DM-De,0.233,64.1,103,Vitinha,24.0,"DM, M (C)",Paris Saint-Germain,1577.0,79000.0,101500000.0,105.608
+49038952,scouting,DM-De,0.23,63.1,103,Khephren Thuram,23.0,"DM, M (C)",Nice,2262.0,72000.0,99000000.0,102.744
+37064720,scouting,DM-De,0.192,62.1,103,Lutsharel Geertruida,24.0,"D (RC), WB (R), DM",Tottenham,1873.0,78000.0,35000000.0,39.056
+28005568,squad,DM-De,0.173,61.2,103,Jordan Henderson,34.0,"DM, M (C)",Man Utd,1090.0,35000.0,5150000.0,6.97
+67276127,scouting,DM-De,0.129,60.2,103,Nico,23.0,"DM, M/AM (C)",Barcelona,1149.0,23000.0,21750000.0,22.946
+14043255,scouting,DM-De,0.122,59.2,103,Guido Rodríguez,30.0,"DM, M (C)",Chelsea,1230.0,82000.0,38000000.0,42.264
+29232937,scouting,DM-De,0.12,58.3,103,Jude Bellingham,21.0,"DM, M/AM (C)",Dortmund,1931.0,63000.0,103000000.0,106.276
+43272557,scouting,DM-De,0.103,57.3,103,Davide Frattesi,25.0,"DM, M (C)",Hertha,1895.0,49500.0,44000000.0,46.574
+55070285,scouting,DM-De,0.077,56.3,103,João Palhinha,29.0,"D (C), DM, M (C)",Fulham,2257.0,60000.0,77000000.0,80.12
+67216396,scouting,DM-De,0.041,55.3,103,Fabián,28.0,"DM, M/AM (C)",Paris Saint-Germain,1613.0,135000.0,156500000.0,163.52
+14229525,scouting,DM-De,0.018,54.4,103,Enzo Fernández,23.0,"DM, M/AM (C)",Benfica,1955.0,89000.0,66000000.0,70.628
+67047092,scouting,DM-De,0.009,53.4,103,Koke,33.0,"DM, M (RLC)",Atlético de Madrid,1791.0,120000.0,34000000.0,40.24
+43094100,scouting,DM-De,-0.008,52.4,103,Lorenzo Pellegrini,28.0,"DM, M/AM (C)",Roma,2286.0,125000.0,41000000.0,47.5
+55070307,scouting,DM-De,-0.013,51.5,103,Rúben Neves,27.0,"DM, M (C)",Real Madrid,1224.0,325000.0,124000000.0,140.9
+48037391,scouting,DM-De,-0.019,50.5,103,Matteo Guendouzi,25.0,"DM, M (C)",Marseille,2134.0,72000.0,69000000.0,72.744
+28108035,scouting,DM-De,-0.022,49.5,103,Reece James,25.0,"D (RC), WB (R), DM",Chelsea,2321.0,250000.0,,
+48030711,scouting,DM-De,-0.032,48.5,103,André-Franck Zambo Anguissa,29.0,"DM, M (C)",Napoli,1725.0,115000.0,59500000.0,65.48
+43093171,scouting,DM-De,-0.052,47.6,103,Piotr Zieliński,30.0,"DM, M/AM (C)",Napoli,1717.0,115000.0,90500000.0,96.48
+19326796,scouting,DM-De,-0.062,46.6,103,Ederson,25.0,"DM, M/AM (C)",Atalanta,2050.0,85000.0,97500000.0,101.92
+24016925,scouting,DM-De,-0.065,45.6,103,Mateo Kovačić,30.0,"DM, M/AM (C)",Chelsea,1545.0,175000.0,56000000.0,65.1
+19061518,scouting,DM-De,-0.07,44.7,103,Casemiro,32.0,"DM, M (C)",Juventus,1804.0,275000.0,,
+85081880,scouting,DM-De,-0.085,43.7,103,N'Golo Kanté,33.0,"DM, M (C)",Chelsea,1916.0,220000.0,19250000.0,30.69
+37061602,scouting,DM-De,-0.108,42.7,103,Orkun Kökçü,24.0,"DM, M/AM (C)",Feyenoord,1949.0,11250.0,32000000.0,32.585
+62127037,scouting,DM-De,-0.114,41.7,103,Sergej Milinković-Savić,29.0,"DM, M/AM (C)",Lazio,1759.0,130000.0,98000000.0,104.76
+67196198,scouting,DM-De,-0.158,40.8,103,Marcos Llorente,29.0,"WB (R), DM, M (RC), AM (C)",Atlético de Madrid,1675.0,135000.0,73000000.0,80.02
+37073317,scouting,DM-De,-0.162,39.8,103,Kenneth Taylor,22.0,"DM, M/AM (C)",Arsenal,1741.0,155000.0,,
+37057982,squad,DM-De,-0.168,38.8,103,Teun Koopmeiners,26.0,"DM, M (C)",Man Utd,1527.0,50000.0,73000000.0,75.6
+91003875,scouting,DM-De,-0.186,37.9,103,İlkay Gündogan,34.0,"DM, M/AM (C)",Man City,771.0,165000.0,4900000.0,13.48
+43298481,scouting,DM-De,-0.202,36.9,103,Sandro Tonali,24.0,"DM, M (C)",Milan,1901.0,130000.0,168500000.0,175.26
+43167354,scouting,DM-De,-0.211,35.9,103,Manuel Locatelli,27.0,"DM, M (C)",Juventus,1623.0,165000.0,144000000.0,152.58
+13136664,scouting,DM-De,-0.215,35.0,103,Franck Kessié,28.0,"DM, M (C)",Barcelona,884.0,200000.0,16000000.0,26.4
+48032338,scouting,DM-De,-0.233,34.0,103,Ismaël Bennacer,27.0,"DM, M (C)",Milan,1710.0,150000.0,321500000.0,329.3
+18097160,scouting,DM-De,-0.241,33.0,103,Albert Sambi Lokonga,25.0,"DM, M (C)",Bayern München,720.0,97000.0,35500000.0,40.544
+13174979,scouting,DM-De,-0.247,32.0,103,Yves Bissouma,28.0,"DM, M (C)",Newcastle,1940.0,98000.0,119000000.0,124.096
+2000049413,scouting,DM-De,-0.283,31.1,103,Gavi,20.0,"DM, M/AM (C)",Barcelona,2073.0,190000.0,133000000.0,142.88
+49056243,scouting,DM-De,-0.297,30.1,103,Eduardo Camavinga,22.0,"DM, M (C)",Real Madrid,682.0,195000.0,54500000.0,64.64
+43201830,scouting,DM-De,-0.299,29.1,103,Lucas Torreira,28.0,"DM, M (C)",Inter,1301.0,140000.0,61500000.0,68.78
+67217524,scouting,DM-De,-0.304,28.2,103,Rodri,28.0,"DM, M (C)",Man City,2159.0,245000.0,85000000.0,97.74
+2000010819,squad,DM-De,-0.317,27.2,103,Isak Hansen-Aarøen,20.0,"DM, M/AM (C)",Man Utd,1403.0,14000.0,49000000.0,49.728
+16147660,scouting,DM-De,-0.326,26.2,103,Xaver Schlager,27.0,"DM, M (C)",Newcastle,1951.0,135000.0,93500000.0,100.52
+14094572,scouting,DM-De,-0.35,25.2,103,Rodrigo Bentancur,27.0,"DM, M (C)",Tottenham,1777.0,115000.0,95000000.0,100.98
+2000123586,squad,DM-De,-0.357,24.3,103,Kobbie Mainoo,19.0,"DM, M (C)",Man Utd,939.0,30500.0,42500000.0,44.086
+156772,scouting,DM-De,-0.379,23.3,103,Toni Kroos,35.0,"DM, M (C)",Liverpool,2091.0,185000.0,2054000.0,11.674
+85140676,scouting,DM-De,-0.401,22.3,103,Naby Keïta,29.0,"DM, M (C)",Liverpool,586.0,130000.0,57000000.0,63.76
+92039023,scouting,DM-De,-0.406,21.4,103,Joshua Kimmich,29.0,"D/WB (R), DM, M (C)",Bayern München,1857.0,300000.0,281000000.0,296.6
+29076100,scouting,DM-De,-0.408,20.4,103,James Ward-Prowse,30.0,"DM, M (C)",Southampton,2231.0,55000.0,18250000.0,21.11
+18077264,scouting,DM-De,-0.423,19.4,103,Youri Tielemans,27.0,"DM, M (C)",Leicester,1897.0,130000.0,80500000.0,87.26
+43026579,scouting,DM-De,-0.45,18.4,103,Marco Verratti,32.0,"DM, M (C)",Paris Saint-Germain,1071.0,175000.0,31500000.0,40.6
+91104807,scouting,DM-De,-0.451,17.5,103,Leon Goretzka,29.0,"DM, M/AM (C)",Bayern München,1637.0,230000.0,244500000.0,256.46
+83169817,scouting,DM-De,-0.452,16.5,103,Florentino Luís,25.0,"DM, M (C)",Newcastle,1101.0,100000.0,49500000.0,54.7
+95079228,squad,DM-De,-0.498,15.5,103,Alex Scott,21.0,"WB (R), DM, M (C), AM (RC)",Man Utd,1820.0,35000.0,47500000.0,49.32
+37047745,scouting,DM-De,-0.501,14.6,103,Frenkie de Jong,27.0,"D (C), DM, M (C)",Man City,2097.0,275000.0,216500000.0,230.8
+83188780,scouting,DM-De,-0.522,13.6,103,Matheus Nunes,26.0,"DM, M/AM (C)",Wolves,1892.0,100000.0,62000000.0,67.2
+28106491,scouting,DM-De,-0.54,12.6,103,Declan Rice,25.0,"D (C), DM, M (C)",West Ham,1213.0,110000.0,75500000.0,81.22
+14157184,scouting,DM-De,-0.541,11.7,103,Alexis Mac Allister,26.0,"DM, M/AM (C), ST (C)",Liverpool,1520.0,105000.0,51000000.0,56.46
+67022040,scouting,DM-De,-0.543,10.7,103,Thiago,33.0,"DM, M/AM (C)",Liverpool,1803.0,225000.0,23500000.0,35.2
+43124203,squad,DM-De,-0.546,9.7,103,Bruno Fernandes,30.0,"DM, M/AM (C)",Man Utd,1834.0,250000.0,108000000.0,121.0
+2000030130,squad,DM-De,-0.575,8.7,103,João Neves,20.0,"DM, M/AM (C)",Montpellier,1179.0,1300.0,61000000.0,61.0676
+19297055,scouting,DM-De,-0.589,7.8,103,Bruno Guimarães,27.0,"DM, M (C)",Newcastle,2073.0,160000.0,120500000.0,128.82
+16191724,scouting,DM-De,-0.594,6.8,103,Nicolas Seiwald,23.0,"DM, M (C)",Arsenal,1819.0,72000.0,,
+86078360,scouting,DM-De,-0.671,5.8,103,Moisés Caicedo,23.0,"DM, M (C)",Tottenham,1937.0,78000.0,78500000.0,82.556
+53095137,scouting,DM-De,-0.706,4.9,103,Martin Ødegaard,26.0,"DM, M (C), AM (RC)",Arsenal,2044.0,155000.0,,
+67211760,scouting,DM-De,-0.816,3.9,103,Mikel Merino,28.0,"D (C), DM, M (C)",Man City,978.0,115000.0,28000000.0,33.98
+85028014,scouting,DM-De,-0.895,2.9,103,Paul Pogba,31.0,"DM, M/AM (LC)",Juventus,1872.0,170000.0,,
+18004457,scouting,DM-De,-0.909,1.9,103,Kevin De Bruyne,33.0,"DM, M (RLC), AM (RC), ST (C)",Man City,2014.0,250000.0,,
+2000182819,squad,DM-De,-1.206,1.0,103,Leny Yoro,19.0,"D (C), DM",APOEL,720.0,5500.0,47500000.0,47.786
+2000175080,squad,SK-Su,0.843,100.0,20,Dennis Seimen,19.0,GK,Man Utd,1260.0,9000.0,58000000.0,58.468
+67030171,squad,SK-Su,0.818,95.0,20,David De Gea,34.0,GK,Man Utd,540.0,50000.0,13500000.0,16.1
+29125334,squad,SK-Su,0.815,90.0,20,Dean Henderson,27.0,GK,Man Utd,1350.0,95000.0,62000000.0,66.94
+85121966,scouting,SK-Su,0.53,85.0,20,Édouard Mendy,32.0,GK,Chelsea,2358.0,130000.0,,
+29137172,scouting,SK-Su,0.403,80.0,20,Aaron Ramsdale,26.0,GK,Arsenal,2610.0,135000.0,,
+55057659,scouting,SK-Su,0.307,75.0,20,Ederson,31.0,GK,Man City,2700.0,180000.0,,
+14048328,scouting,SK-Su,0.097,70.0,20,Juan Musso,30.0,GK,Tottenham,3060.0,100000.0,79000000.0,84.2
+18026122,scouting,SK-Su,0.076,65.0,20,Thibaut Courtois,32.0,GK,Real Madrid,2340.0,250000.0,,
+35017428,scouting,SK-Su,-0.038,60.0,20,Marc-André ter Stegen,32.0,GK,Barcelona,2340.0,245000.0,,
+8718372,scouting,SK-Su,-0.065,55.0,20,Manuel Neuer,38.0,GK,Bayern München,2250.0,185000.0,,
+19058734,scouting,SK-Su,-0.174,50.0,20,Alisson,32.0,GK,Liverpool,2970.0,190000.0,,
+29156212,scouting,SK-Su,-0.205,45.0,20,Robert Sánchez,27.0,GK,Hoffenheim,1440.0,44500.0,23000000.0,25.314
+70097314,scouting,SK-Su,-0.225,40.0,20,Uğurcan Çakır,28.0,GK,Newcastle,2790.0,100000.0,65000000.0,70.2
+67200923,scouting,SK-Su,-0.246,35.0,20,Unai Simón,27.0,GK,Athletic Club,1751.0,105000.0,89000000.0,94.46
+83169226,scouting,SK-Su,-0.254,30.0,20,Diogo Costa,25.0,GK,Porto,1972.0,62000.0,43000000.0,46.224
+64016316,scouting,SK-Su,-0.444,25.0,20,Jan Oblak,32.0,GK,Atlético de Madrid,2340.0,300000.0,,
+71101334,scouting,SK-Su,-0.487,20.0,20,Anatolii Trubin,23.0,GK,Shakhtar,1836.0,23000.0,113000000.0,114.196
+43252073,scouting,SK-Su,-0.523,15.0,20,Gianluigi Donnarumma,25.0,GK,Paris Saint-Germain,2430.0,225000.0,220500000.0,232.2
+85094520,scouting,SK-Su,-0.582,10.0,20,Mike Maignan,29.0,GK,Milan,1980.0,97000.0,219000000.0,224.044
+43140326,scouting,SK-Su,-0.646,5.0,20,Alex Meret,27.0,GK,Napoli,1800.0,110000.0,79000000.0,84.72
+85139014,scouting,SS-At,1.544,100.0,142,Kylian Mbappé,26.0,"AM (RL), ST (C)",Paris Saint-Germain,2056.0,975000.0,,
+29179241,scouting,SS-At,1.149,99.3,142,Erling Haaland,24.0,ST (C),Man City,2138.0,425000.0,,
+78090138,scouting,SS-At,0.914,98.6,142,Darwin Núñez,25.0,"AM (RL), ST (C)",Dortmund,1608.0,98000.0,311500000.0,316.596
+67197125,scouting,SS-At,0.886,97.9,142,Marco Asensio,28.0,AM (RLC),Real Madrid,795.0,135000.0,79500000.0,86.52
+719601,scouting,SS-At,0.88,97.2,142,Robert Lewandowski,36.0,"AM (C), ST (C)",Barcelona,2154.0,210000.0,80000000.0,90.92
+28100266,scouting,SS-At,0.869,96.5,142,Marcus Rashford,27.0,"M/AM (L), ST (C)",Bayern München,1458.0,205000.0,158000000.0,168.66
+62246208,squad,SS-At,0.857,95.8,142,Benjamin Šeško,21.0,ST (C),Man Utd,1811.0,90000.0,114000000.0,118.68
+85100467,scouting,SS-At,0.819,95.1,142,Sadio Mané,32.0,"AM (RLC), ST (C)",Bayern München,1511.0,215000.0,,
+37024470,scouting,SS-At,0.772,94.4,142,Memphis Depay,30.0,"AM (LC), ST (C)",Paris Saint-Germain,517.0,170000.0,73000000.0,81.84
+28122642,scouting,SS-At,0.686,93.7,142,Bukayo Saka,23.0,AM (RL),Arsenal,1738.0,195000.0,119000000.0,129.14
+98028755,scouting,SS-At,0.661,93.0,142,Mohamed Salah,32.0,"AM (RLC), ST (C)",Liverpool,2493.0,350000.0,,
+14110660,scouting,SS-At,0.659,92.3,142,Lautaro Martínez,27.0,"AM (C), ST (C)",Inter,1941.0,200000.0,146000000.0,156.4
+93070286,scouting,SS-At,0.614,91.5,142,Alexander Isak,25.0,"AM (L), ST (C)",Newcastle,1962.0,120000.0,98000000.0,104.24
+91138280,scouting,SS-At,0.608,90.8,142,Leroy Sané,29.0,"M (RL), AM (RLC)",Bayern München,1428.0,275000.0,106500000.0,120.8
+67220143,scouting,SS-At,0.521,90.1,142,Mikel Oyarzábal,27.0,"AM (RLC), ST (C)",Real Sociedad,1943.0,235000.0,74000000.0,86.22
+62182055,scouting,SS-At,0.515,89.4,142,Dušan Vlahović,24.0,ST (C),Juventus,1899.0,235000.0,210000000.0,222.22
+67245235,squad,SS-At,0.515,88.7,142,Fran García,25.0,D/WB/M/AM (L),Man Utd,630.0,34000.0,21000000.0,22.768
+43010773,scouting,SS-At,0.475,88.0,142,Ciro Immobile,34.0,ST (C),Lazio,2083.0,125000.0,,
+67295650,scouting,SS-At,0.464,87.3,142,Yeremy Pino,22.0,"AM (RLC), ST (C)",Villarreal,2272.0,135000.0,115000000.0,122.02
+19351309,scouting,SS-At,0.46,86.6,142,Gabriel Martinelli,23.0,"AM (RL), ST (C)",Arsenal,2132.0,145000.0,,
+16202373,squad,SS-At,0.456,85.9,142,Dominik Szoboszlai,24.0,"M (LC), AM (RLC)",Man Utd,691.0,54000.0,80500000.0,83.308
+14043349,scouting,SS-At,0.446,85.2,142,Ángel Correa,29.0,"M (R), AM (RLC), ST (C)",Atlético de Madrid,1634.0,100000.0,86000000.0,91.2
+43316850,scouting,SS-At,0.445,84.5,142,Giacomo Raspadori,24.0,"AM (LC), ST (C)",Napoli,484.0,110000.0,74500000.0,80.22
+28067800,scouting,SS-At,0.427,83.8,142,Jack Grealish,29.0,"M (RL), AM (RLC)",Real Madrid,1622.0,350000.0,141000000.0,159.2
+28109599,scouting,SS-At,0.423,83.1,142,Emile Smith Rowe,24.0,"M (C), AM (RLC)",Arsenal,1857.0,130000.0,96000000.0,102.76
+19306929,scouting,SS-At,0.414,82.4,142,Rodrygo,24.0,"M (R), AM (RL), ST (C)",Real Madrid,1746.0,275000.0,120000000.0,134.3
+18083491,scouting,SS-At,0.388,81.7,142,Leon Bailey,27.0,"M/AM (RL), ST (C)",Aston Villa,1432.0,115000.0,50000000.0,55.98
+19302146,scouting,SS-At,0.385,81.0,142,Vinícius Júnior,24.0,"M (L), AM (RL)",Man City,1903.0,300000.0,,
+19024412,scouting,SS-At,0.374,80.3,142,Neymar,32.0,"M (L), AM (LC), ST (C)",Paris Saint-Germain,1375.0,800000.0,,
+28097985,scouting,SS-At,0.368,79.6,142,Tammy Abraham,27.0,ST (C),Roma,2232.0,140000.0,66500000.0,73.78
+2000010819,squad,SS-At,0.364,78.9,142,Isak Hansen-Aarøen,20.0,"DM, M/AM (C)",Man Utd,1403.0,14000.0,49000000.0,49.728
+85140178,scouting,SS-At,0.349,78.2,142,Ousmane Dembélé,27.0,M/AM (RL),Barcelona,1543.0,350000.0,127000000.0,145.2
+67229630,scouting,SS-At,0.344,77.5,142,Youssef En-Nesyri,27.0,"AM (L), ST (C)",Sevilla,1742.0,145000.0,53500000.0,61.04
+92020288,scouting,SS-At,0.33,76.8,142,Heung-Min Son,32.0,"M/AM (L), ST (C)",Tottenham,2018.0,210000.0,,
+83111483,scouting,SS-At,0.328,76.1,142,Rafael Leão,25.0,"AM (L), ST (C)",Milan,1829.0,120000.0,231000000.0,237.24
+72051281,scouting,SS-At,0.321,75.4,142,Giovanni Reyna,22.0,M/AM (LC),Dortmund,1934.0,69000.0,82000000.0,85.588
+25042141,scouting,SS-At,0.304,74.6,142,Patrik Schick,28.0,"AM (RC), ST (C)",Real Madrid,1644.0,230000.0,84000000.0,95.96
+55063493,scouting,SS-At,0.296,73.9,142,Rafa,31.0,"M (L), AM (RLC), ST (C)",Newcastle,2430.0,135000.0,,
+71101331,scouting,SS-At,0.288,73.2,142,Mykhaylo Mudryk,24.0,"M (L), AM (RLC)",Shakhtar,1677.0,5000.0,95000000.0,95.26
+89056845,scouting,SS-At,0.287,72.5,142,Ferran Torres,24.0,"M (R), AM (RLC), ST (C)",Barcelona,1848.0,130000.0,142000000.0,148.76
+27010680,scouting,SS-At,0.273,71.8,142,Christian Eriksen,32.0,"DM, M/AM (C)",Al-Nassr (KSA),2143.0,130000.0,,
+59130638,scouting,SS-At,0.271,71.1,142,Khvicha Kvaratskhelia,23.0,AM (RLC),Napoli,1133.0,100000.0,,
+55041710,scouting,SS-At,0.268,70.4,142,Gonçalo Guedes,28.0,"M (RL), AM (RLC), ST (C)",Wolves,2165.0,90000.0,85500000.0,90.18
+67269484,scouting,SS-At,0.258,69.7,142,Samuel Chukwueze,25.0,"M (R), AM (RL), ST (C)",Villarreal,1978.0,73000.0,40000000.0,43.796
+43161651,scouting,SS-At,0.254,69.0,142,Federico Chiesa,27.0,M/AM (RL),Juventus,1655.0,190000.0,239500000.0,249.38
+37053643,scouting,SS-At,0.25,68.3,142,Gianluca Scamacca,26.0,ST (C),West Ham,2062.0,115000.0,105500000.0,111.48
+19326796,scouting,SS-At,0.249,67.6,142,Ederson,25.0,"DM, M/AM (C)",Atalanta,2050.0,85000.0,97500000.0,101.92
+92051583,scouting,SS-At,0.235,66.9,142,Timo Werner,28.0,"M (L), AM (RL), ST (C)",RB Leipzig,2106.0,150000.0,67500000.0,75.3
+37062185,scouting,SS-At,0.231,66.2,142,Cody Gakpo,25.0,"M (L), AM (RL), ST (C)",Tottenham,1502.0,61000.0,94500000.0,97.672
+29125842,scouting,SS-At,0.202,65.5,142,Jarrod Bowen,28.0,"M (RL), AM (RLC), ST (C)",Newcastle,2219.0,100000.0,68500000.0,73.7
+29179717,scouting,SS-At,0.19,64.8,142,Pedro Neto,24.0,"AM (RLC), ST (C)",Wolves,2169.0,145000.0,99000000.0,106.54
+7458500,scouting,SS-At,0.186,64.1,142,Lionel Messi,37.0,"M/AM (RC), ST (C)",Paris Saint-Germain,1660.0,220000.0,,
+13200568,scouting,SS-At,0.183,63.4,142,Mohammed Kudus,24.0,"M/AM (C), ST (C)",Ajax,1618.0,62000.0,120500000.0,123.724
+95079228,squad,SS-At,0.155,62.7,142,Alex Scott,21.0,"WB (R), DM, M (C), AM (RC)",Man Utd,1820.0,35000.0,47500000.0,49.32
+18007344,scouting,SS-At,0.149,62.0,142,Romelu Lukaku,31.0,ST (C),Chelsea,1582.0,350000.0,55000000.0,73.2
+2000020287,squad,SS-At,0.133,61.3,142,Andreas Schjelderup,20.0,"AM (LC), ST (C)",Man Utd,1622.0,15000.0,96000000.0,96.78
+19226741,scouting,SS-At,0.13,60.6,142,Lucas Paquetá,27.0,"M (C), AM (RC), ST (C)",Inter,1213.0,130000.0,54000000.0,60.76
+28108494,scouting,SS-At,0.114,59.9,142,Phil Foden,24.0,"M (C), AM (RLC), ST (C)",Man City,2001.0,225000.0,,
+28066083,scouting,SS-At,0.113,59.2,142,Serge Gnabry,29.0,"M/AM (RL), ST (C)",Bayern München,737.0,275000.0,59000000.0,73.3
+13158205,scouting,SS-At,0.11,58.5,142,Victor Osimhen,26.0,ST (C),Napoli,1654.0,155000.0,156000000.0,164.06
+19220266,scouting,SS-At,0.103,57.7,142,Gabriel Jesus,27.0,"AM (RLC), ST (C)",Arsenal,1780.0,180000.0,,
+53167331,scouting,SS-At,0.098,57.0,142,Tobias Gulliksen,21.0,M/AM (LC),Nice,1764.0,8750.0,50000000.0,50.455
+37061602,scouting,SS-At,0.093,56.3,142,Orkun Kökçü,24.0,"DM, M/AM (C)",Feyenoord,1949.0,11250.0,32000000.0,32.585
+14000219,scouting,SS-At,0.079,55.6,142,Ángel Di María,36.0,M/AM (RLC),Juventus,1983.0,160000.0,7900000.0,16.22
+19380666,scouting,SS-At,0.073,54.9,142,Marcos Leonardo,21.0,"AM (L), ST (C)",Ajax,1840.0,45500.0,79000000.0,81.366
+37055844,scouting,SS-At,0.067,54.2,142,Donyell Malen,25.0,"AM (RLC), ST (C)",Dortmund,1854.0,74000.0,69000000.0,72.848
+16279486,scouting,SS-At,0.066,53.5,142,Karim Adeyemi,22.0,"AM (R), ST (C)",Dortmund,1752.0,165000.0,88000000.0,96.58
+43425040,squad,SS-At,0.062,52.8,142,Amad Diallo,22.0,"WB/M (R), AM (RLC), ST (C)",Man Utd,1202.0,16000.0,31000000.0,31.832
+48044574,scouting,SS-At,0.058,52.1,142,Moussa Diaby,25.0,M/AM (RL),Bayer Leverkusen,1972.0,86000.0,48000000.0,52.472
+28124579,scouting,SS-At,0.031,51.4,142,Jamal Musiala,21.0,"M (C), AM (RLC), ST (C)",Bayern München,1690.0,300000.0,255000000.0,270.6
+58104594,scouting,SS-At,0.029,50.7,142,Alexandr Golovin,28.0,M/AM (LC),Monaco,2257.0,76000.0,57000000.0,60.952
+29123128,scouting,SS-At,0.025,50.0,142,Dominic Calvert-Lewin,27.0,"AM (RL), ST (C)",Man City,705.0,105000.0,28500000.0,33.96
+18110528,scouting,SS-At,0.021,49.3,142,Charles De Ketelaere,23.0,"M (C), AM (LC), ST (C)",Milan,1878.0,125000.0,88500000.0,95.0
+27156352,scouting,SS-At,-0.0,48.6,142,Maurits Kjærgaard,21.0,"M/AM (C), ST (C)",Tottenham,2116.0,87000.0,91000000.0,95.524
+67293495,scouting,SS-At,-0.002,47.9,142,Pedri,22.0,"M (C), AM (RLC)",Barcelona,1792.0,215000.0,138000000.0,149.18
+19340940,scouting,SS-At,-0.013,47.2,142,Pepê,27.0,"M (RLC), AM (RL)",Porto,1937.0,25500.0,39500000.0,40.826
+83174759,scouting,SS-At,-0.014,46.5,142,Fábio Vieira,24.0,"M (C), AM (RLC)",Arsenal,926.0,80000.0,220000000.0,224.16
+43094100,scouting,SS-At,-0.025,45.8,142,Lorenzo Pellegrini,28.0,"DM, M/AM (C)",Roma,2286.0,125000.0,41000000.0,47.5
+19260918,scouting,SS-At,-0.028,45.1,142,David Neres,27.0,"M/AM (RL), ST (C)",Benfica,1775.0,91000.0,47000000.0,51.732
+75045691,scouting,SS-At,-0.029,44.4,142,Marcelino Núñez,24.0,M/AM (C),Norwich,1908.0,57000.0,45000000.0,47.964
+67276482,scouting,SS-At,-0.034,43.7,142,Ander Barrenetxea,23.0,"M/AM (RL), ST (C)",Real Sociedad,2068.0,38500.0,36000000.0,38.002
+67086656,scouting,SS-At,-0.038,43.0,142,Antoine Griezmann,33.0,"AM (RLC), ST (C)",Atlético de Madrid,1617.0,230000.0,,
+18027198,scouting,SS-At,-0.041,42.3,142,Yannick Carrasco,31.0,"WB (L), M/AM (RL)",Atlético de Madrid,1507.0,140000.0,123000000.0,130.28
+83137935,scouting,SS-At,-0.043,41.5,142,Francisco Trincão,25.0,"M (R), AM (RL)",Sporting CP,1678.0,29000.0,54500000.0,56.008
+14217167,scouting,SS-At,-0.043,40.8,142,Alan Velasco,22.0,"AM (RLC), ST (C)",Lyon,1516.0,42000.0,52500000.0,54.684
+67276230,scouting,SS-At,-0.059,40.1,142,Nico Williams,22.0,M/AM (RL),Athletic Club,2068.0,29500.0,91000000.0,92.534
+18097159,squad,SS-At,-0.07,39.4,142,Alexis Saelemaekers,25.0,WB/M/AM (R),Man Utd,1602.0,36000.0,78500000.0,80.372
+29192705,scouting,SS-At,-0.071,38.7,142,Pedro Gonçalves,26.0,"M (C), AM (RLC), ST (C)",Sporting CP,2041.0,26000.0,42000000.0,43.352
+55041632,scouting,SS-At,-0.101,38.0,142,Bernardo Silva,30.0,"M/AM (RC), ST (C)",Man City,2206.0,250000.0,,
+83169822,scouting,SS-At,-0.104,37.3,142,João Félix,25.0,"AM (RLC), ST (C)",Paris Saint-Germain,1121.0,165000.0,264000000.0,272.58
+76062743,scouting,SS-At,-0.106,36.6,142,Daniel Ruiz,23.0,AM (RLC),Fulham,2087.0,33000.0,31000000.0,32.716
+16254093,scouting,SS-At,-0.107,35.9,142,Luka Sučić,22.0,"M (C), AM (RC)",Red Bull Salzburg,1090.0,21000.0,16000000.0,17.092
+29221846,scouting,SS-At,-0.127,35.2,142,Michael Olise,23.0,AM (RC),Crystal Palace,2127.0,53000.0,85000000.0,87.756
+2000049413,scouting,SS-At,-0.154,34.5,142,Gavi,20.0,"DM, M/AM (C)",Barcelona,2073.0,190000.0,133000000.0,142.88
+92074020,scouting,SS-At,-0.158,33.8,142,Christian Pulisic,26.0,"WB (R), M (RL), AM (RLC)",RB Leipzig,1400.0,100000.0,79500000.0,84.7
+53095137,scouting,SS-At,-0.173,33.1,142,Martin Ødegaard,26.0,"DM, M (C), AM (RC)",Arsenal,2044.0,155000.0,,
+35011448,scouting,SS-At,-0.179,32.4,142,Thomas Müller,35.0,"M/AM (RC), ST (C)",Bayern München,1685.0,180000.0,,
+43124203,squad,SS-At,-0.199,31.7,142,Bruno Fernandes,30.0,"DM, M/AM (C)",Man Utd,1834.0,250000.0,108000000.0,121.0
+62201068,scouting,SS-At,-0.23,31.0,142,Ivan Ilić,23.0,"DM, M/AM (C)",Atlético de Madrid,1605.0,57000.0,53500000.0,56.464
+43093171,scouting,SS-At,-0.236,30.3,142,Piotr Zieliński,30.0,"DM, M/AM (C)",Napoli,1717.0,115000.0,90500000.0,96.48
+67199158,scouting,SS-At,-0.268,29.6,142,Brais Méndez,28.0,M/AM (RC),Real Sociedad,1792.0,33000.0,45000000.0,46.716
+28049320,scouting,SS-At,-0.3,28.9,142,Harry Kane,31.0,"AM (LC), ST (C)",Tottenham,2187.0,275000.0,,
+24048100,scouting,SS-At,-0.319,28.2,142,Dani Olmo,26.0,"M (C), AM (RLC)",Newcastle,1413.0,145000.0,66000000.0,73.54
+2000163799,squad,SS-At,-0.323,27.5,142,Nico Paz,20.0,"M (RL), AM (RLC)",Man Utd,456.0,1500.0,36000000.0,36.078
+28054109,scouting,SS-At,-0.324,26.8,142,Raheem Sterling,30.0,"M/AM (RL), ST (C)",Chelsea,1494.0,350000.0,75000000.0,93.2
+55083779,scouting,SS-At,-0.33,26.1,142,Diogo Jota,28.0,"AM (RL), ST (C)",Liverpool,737.0,140000.0,43500000.0,50.78
+29156522,scouting,SS-At,-0.333,25.4,142,Ebere Eze,26.0,"M (C), AM (LC)",Crystal Palace,2289.0,85000.0,39500000.0,43.92
+62127037,scouting,SS-At,-0.338,24.6,142,Sergej Milinković-Savić,29.0,"DM, M/AM (C)",Lazio,1759.0,130000.0,98000000.0,104.76
+43295814,scouting,SS-At,-0.34,23.9,142,Dejan Kulusevski,24.0,"M (R), AM (RC)",Tottenham,2018.0,175000.0,151000000.0,160.1
+14229525,scouting,SS-At,-0.345,23.2,142,Enzo Fernández,23.0,"DM, M/AM (C)",Benfica,1955.0,89000.0,66000000.0,70.628
+18004457,scouting,SS-At,-0.364,22.5,142,Kevin De Bruyne,33.0,"DM, M (RLC), AM (RC), ST (C)",Man City,2014.0,250000.0,,
+28100207,scouting,SS-At,-0.371,21.8,142,Harvey Barnes,27.0,"M (L), AM (RLC), ST (C)",Leicester,1845.0,105000.0,68500000.0,73.96
+14157184,scouting,SS-At,-0.39,21.1,142,Alexis Mac Allister,26.0,"DM, M/AM (C), ST (C)",Liverpool,1520.0,105000.0,51000000.0,56.46
+67214613,scouting,SS-At,-0.399,20.4,142,Pablo Fornals,28.0,"M (C), AM (LC)",West Ham,1362.0,80000.0,68500000.0,72.66
+14183207,scouting,SS-At,-0.411,19.7,142,Julián Álvarez,24.0,"AM (RLC), ST (C)",Crystal Palace,1964.0,66000.0,43000000.0,46.432
+27164470,squad,SS-At,-0.411,19.0,142,Patrick Dorgu,20.0,D/WB/M/AM (L),Man Utd,463.0,1000.0,27500000.0,27.552
+67115823,scouting,SS-At,-0.413,18.3,142,Gerard Moreno,32.0,"AM (RC), ST (C)",Villarreal,1919.0,44000.0,,
+24016925,scouting,SS-At,-0.427,17.6,142,Mateo Kovačić,30.0,"DM, M/AM (C)",Chelsea,1545.0,175000.0,56000000.0,65.1
+91151081,scouting,SS-At,-0.428,16.9,142,Kai Havertz,25.0,"M/AM (C), ST (C)",Chelsea,1999.0,200000.0,80000000.0,90.4
+28093567,scouting,SS-At,-0.444,16.2,142,James Maddison,28.0,"M (LC), AM (RLC)",Leicester,2300.0,110000.0,46000000.0,51.72
+78074594,scouting,SS-At,-0.466,15.5,142,Federico Valverde,26.0,"DM, M (RC), AM (R)",Real Madrid,1613.0,350000.0,169000000.0,187.2
+67276127,scouting,SS-At,-0.505,14.8,142,Nico,23.0,"DM, M/AM (C)",Barcelona,1149.0,23000.0,21750000.0,22.946
+91193048,scouting,SS-At,-0.519,14.1,142,Florian Wirtz,21.0,M/AM (C),Bayer Leverkusen,1602.0,74000.0,77500000.0,81.348
+28103590,scouting,SS-At,-0.534,13.4,142,Mason Mount,26.0,"M (C), AM (RLC)",Chelsea,2188.0,175000.0,75000000.0,84.1
+51012751,scouting,SS-At,-0.538,12.7,142,Jesús Corona,32.0,"WB/M (R), AM (RLC)",Sevilla,1845.0,66000.0,,
+20041862,scouting,SS-At,-0.558,12.0,142,Alphonso Davies,24.0,D/WB/M/AM (L),Bayern München,1543.0,250000.0,140000000.0,153.0
+85028014,scouting,SS-At,-0.619,11.3,142,Paul Pogba,31.0,"DM, M/AM (LC)",Juventus,1872.0,170000.0,,
+76049803,scouting,SS-At,-0.69,10.6,142,Luis Díaz,27.0,"M/AM (L), ST (C)",Liverpool,905.0,250000.0,195000000.0,208.0
+28115792,scouting,SS-At,-0.755,9.9,142,Neco Williams,23.0,"D/WB (RL), M/AM (R)",Bournemouth,1863.0,59000.0,41000000.0,44.068
+67178177,scouting,SS-At,-0.764,9.2,142,José Gayà,29.0,D/WB/M/AM (L),Valencia,1890.0,58000.0,86000000.0,89.016
+91104807,scouting,SS-At,-0.772,8.5,142,Leon Goretzka,29.0,"DM, M/AM (C)",Bayern München,1637.0,230000.0,244500000.0,256.46
+85140301,scouting,SS-At,-0.798,7.7,142,Christopher Nkunku,27.0,"M/AM (RLC), ST (C)",Liverpool,1631.0,190000.0,155500000.0,165.38
+83188780,scouting,SS-At,-0.8,7.0,142,Matheus Nunes,26.0,"DM, M/AM (C)",Wolves,1892.0,100000.0,62000000.0,67.2
+29232937,scouting,SS-At,-0.88,6.3,142,Jude Bellingham,21.0,"DM, M/AM (C)",Dortmund,1931.0,63000.0,103000000.0,106.276
+67216396,scouting,SS-At,-0.909,5.6,142,Fabián,28.0,"DM, M/AM (C)",Paris Saint-Germain,1613.0,135000.0,156500000.0,163.52
+37073317,scouting,SS-At,-0.955,4.9,142,Kenneth Taylor,22.0,"DM, M/AM (C)",Arsenal,1741.0,155000.0,,
+91003875,scouting,SS-At,-0.97,4.2,142,İlkay Gündogan,34.0,"DM, M/AM (C)",Man City,771.0,165000.0,4900000.0,13.48
+71081391,scouting,SS-At,-0.977,3.5,142,Oleksandr Zinchenko,28.0,"D/WB (L), DM, M/AM (RLC)",Arsenal,1725.0,120000.0,193000000.0,199.24
+67196198,scouting,SS-At,-0.983,2.8,142,Marcos Llorente,29.0,"WB (R), DM, M (RC), AM (C)",Atlético de Madrid,1675.0,135000.0,73000000.0,80.02
+67022040,scouting,SS-At,-1.071,2.1,142,Thiago,33.0,"DM, M/AM (C)",Liverpool,1803.0,225000.0,23500000.0,35.2
+67215284,scouting,SS-At,-1.11,1.4,142,Marc Cucurella,26.0,"D (LC), WB/M/AM (L)",Chelsea,1758.0,110000.0,151000000.0,156.72
+2000030130,squad,SS-At,-1.137,0.7,142,João Neves,20.0,"DM, M/AM (C)",Montpellier,1179.0,1300.0,61000000.0,61.0676
+29125343,squad,VOL-At,1.454,100.0,135,Scott McTominay,28.0,"D (C), DM, M (C)",Man Utd,1115.0,50000.0,42000000.0,44.6
+27010680,scouting,VOL-At,0.897,99.3,135,Christian Eriksen,32.0,"DM, M/AM (C)",Al-Nassr (KSA),2143.0,130000.0,,
+2000010819,squad,VOL-At,0.894,98.5,135,Isak Hansen-Aarøen,20.0,"DM, M/AM (C)",Man Utd,1403.0,14000.0,49000000.0,49.728
+16202373,squad,VOL-At,0.845,97.8,135,Dominik Szoboszlai,24.0,"M (LC), AM (RLC)",Man Utd,691.0,54000.0,80500000.0,83.308
+7458500,scouting,VOL-At,0.823,97.0,135,Lionel Messi,37.0,"M/AM (RC), ST (C)",Paris Saint-Germain,1660.0,220000.0,,
+28109599,scouting,VOL-At,0.738,96.3,135,Emile Smith Rowe,24.0,"M (C), AM (RLC)",Arsenal,1857.0,130000.0,96000000.0,102.76
+19226741,scouting,VOL-At,0.737,95.6,135,Lucas Paquetá,27.0,"M (C), AM (RC), ST (C)",Inter,1213.0,130000.0,54000000.0,60.76
+72051281,scouting,VOL-At,0.707,94.8,135,Giovanni Reyna,22.0,M/AM (LC),Dortmund,1934.0,69000.0,82000000.0,85.588
+2000049413,scouting,VOL-At,0.705,94.1,135,Gavi,20.0,"DM, M/AM (C)",Barcelona,2073.0,190000.0,133000000.0,142.88
+43094100,scouting,VOL-At,0.703,93.3,135,Lorenzo Pellegrini,28.0,"DM, M/AM (C)",Roma,2286.0,125000.0,41000000.0,47.5
+27156352,scouting,VOL-At,0.694,92.6,135,Maurits Kjærgaard,21.0,"M/AM (C), ST (C)",Tottenham,2116.0,87000.0,91000000.0,95.524
+43124203,squad,VOL-At,0.688,91.9,135,Bruno Fernandes,30.0,"DM, M/AM (C)",Man Utd,1834.0,250000.0,108000000.0,121.0
+13136664,scouting,VOL-At,0.652,91.1,135,Franck Kessié,28.0,"DM, M (C)",Barcelona,884.0,200000.0,16000000.0,26.4
+58104594,scouting,VOL-At,0.632,90.4,135,Alexandr Golovin,28.0,M/AM (LC),Monaco,2257.0,76000.0,57000000.0,60.952
+19326796,scouting,VOL-At,0.616,89.6,135,Ederson,25.0,"DM, M/AM (C)",Atalanta,2050.0,85000.0,97500000.0,101.92
+67293495,scouting,VOL-At,0.598,88.9,135,Pedri,22.0,"M (C), AM (RLC)",Barcelona,1792.0,215000.0,138000000.0,149.18
+13200568,scouting,VOL-At,0.581,88.1,135,Mohammed Kudus,24.0,"M/AM (C), ST (C)",Ajax,1618.0,62000.0,120500000.0,123.724
+95079228,squad,VOL-At,0.58,87.4,135,Alex Scott,21.0,"WB (R), DM, M (C), AM (RC)",Man Utd,1820.0,35000.0,47500000.0,49.32
+53167331,scouting,VOL-At,0.575,86.7,135,Tobias Gulliksen,21.0,M/AM (LC),Nice,1764.0,8750.0,50000000.0,50.455
+28108494,scouting,VOL-At,0.572,85.9,135,Phil Foden,24.0,"M (C), AM (RLC), ST (C)",Man City,2001.0,225000.0,,
+37061602,scouting,VOL-At,0.567,85.2,135,Orkun Kökçü,24.0,"DM, M/AM (C)",Feyenoord,1949.0,11250.0,32000000.0,32.585
+48042326,scouting,VOL-At,0.542,84.4,135,Aurélien Tchouameni,24.0,"DM, M (C)",Real Madrid,1875.0,350000.0,184000000.0,202.2
+16254093,scouting,VOL-At,0.529,83.7,135,Luka Sučić,22.0,"M (C), AM (RC)",Red Bull Salzburg,1090.0,21000.0,16000000.0,17.092
+67246385,scouting,VOL-At,0.515,83.0,135,Martín Zubimendi,25.0,"DM, M (C)",Real Madrid,506.0,93000.0,43000000.0,47.836
+62127037,scouting,VOL-At,0.515,82.2,135,Sergej Milinković-Savić,29.0,"DM, M/AM (C)",Lazio,1759.0,130000.0,98000000.0,104.76
+35011448,scouting,VOL-At,0.489,81.5,135,Thomas Müller,35.0,"M/AM (RC), ST (C)",Bayern München,1685.0,180000.0,,
+29192705,scouting,VOL-At,0.448,80.7,135,Pedro Gonçalves,26.0,"M (C), AM (RLC), ST (C)",Sporting CP,2041.0,26000.0,42000000.0,43.352
+28124579,scouting,VOL-At,0.438,80.0,135,Jamal Musiala,21.0,"M (C), AM (RLC), ST (C)",Bayern München,1690.0,300000.0,255000000.0,270.6
+14229525,scouting,VOL-At,0.42,79.3,135,Enzo Fernández,23.0,"DM, M/AM (C)",Benfica,1955.0,89000.0,66000000.0,70.628
+2000123586,squad,VOL-At,0.417,78.5,135,Kobbie Mainoo,19.0,"DM, M (C)",Man Utd,939.0,30500.0,42500000.0,44.086
+67276127,scouting,VOL-At,0.416,77.8,135,Nico,23.0,"DM, M/AM (C)",Barcelona,1149.0,23000.0,21750000.0,22.946
+83174759,scouting,VOL-At,0.411,77.0,135,Fábio Vieira,24.0,"M (C), AM (RLC)",Arsenal,926.0,80000.0,220000000.0,224.16
+49038952,scouting,VOL-At,0.4,76.3,135,Khephren Thuram,23.0,"DM, M (C)",Nice,2262.0,72000.0,99000000.0,102.744
+43139595,scouting,VOL-At,0.397,75.6,135,Nicolò Barella,27.0,"DM, M (C)",Inter,1877.0,175000.0,195000000.0,204.1
+55070307,scouting,VOL-At,0.376,74.8,135,Rúben Neves,27.0,"DM, M (C)",Real Madrid,1224.0,325000.0,124000000.0,140.9
+75045691,scouting,VOL-At,0.354,74.1,135,Marcelino Núñez,24.0,M/AM (C),Norwich,1908.0,57000.0,45000000.0,47.964
+14000219,scouting,VOL-At,0.345,73.3,135,Ángel Di María,36.0,M/AM (RLC),Juventus,1983.0,160000.0,7900000.0,16.22
+53095137,scouting,VOL-At,0.342,72.6,135,Martin Ødegaard,26.0,"DM, M (C), AM (RC)",Arsenal,2044.0,155000.0,,
+62201068,scouting,VOL-At,0.318,71.9,135,Ivan Ilić,23.0,"DM, M/AM (C)",Atlético de Madrid,1605.0,57000.0,53500000.0,56.464
+43272557,scouting,VOL-At,0.295,71.1,135,Davide Frattesi,25.0,"DM, M (C)",Hertha,1895.0,49500.0,44000000.0,46.574
+19340940,scouting,VOL-At,0.289,70.4,135,Pepê,27.0,"M (RLC), AM (RL)",Porto,1937.0,25500.0,39500000.0,40.826
+24048100,scouting,VOL-At,0.276,69.6,135,Dani Olmo,26.0,"M (C), AM (RLC)",Newcastle,1413.0,145000.0,66000000.0,73.54
+43093171,scouting,VOL-At,0.273,68.9,135,Piotr Zieliński,30.0,"DM, M/AM (C)",Napoli,1717.0,115000.0,90500000.0,96.48
+86078360,scouting,VOL-At,0.262,68.1,135,Moisés Caicedo,23.0,"DM, M (C)",Tottenham,1937.0,78000.0,78500000.0,82.556
+48037391,scouting,VOL-At,0.258,67.4,135,Matteo Guendouzi,25.0,"DM, M (C)",Marseille,2134.0,72000.0,69000000.0,72.744
+67214613,scouting,VOL-At,0.253,66.7,135,Pablo Fornals,28.0,"M (C), AM (LC)",West Ham,1362.0,80000.0,68500000.0,72.66
+29156522,scouting,VOL-At,0.242,65.9,135,Ebere Eze,26.0,"M (C), AM (LC)",Crystal Palace,2289.0,85000.0,39500000.0,43.92
+83174762,scouting,VOL-At,0.239,65.2,135,Vitinha,24.0,"DM, M (C)",Paris Saint-Germain,1577.0,79000.0,101500000.0,105.608
+67199158,scouting,VOL-At,0.22,64.4,135,Brais Méndez,28.0,M/AM (RC),Real Sociedad,1792.0,33000.0,45000000.0,46.716
+28005568,squad,VOL-At,0.209,63.7,135,Jordan Henderson,34.0,"DM, M (C)",Man Utd,1090.0,35000.0,5150000.0,6.97
+92039023,scouting,VOL-At,0.202,63.0,135,Joshua Kimmich,29.0,"D/WB (R), DM, M (C)",Bayern München,1857.0,300000.0,281000000.0,296.6
+18004457,scouting,VOL-At,0.202,62.2,135,Kevin De Bruyne,33.0,"DM, M (RLC), AM (RC), ST (C)",Man City,2014.0,250000.0,,
+18110528,scouting,VOL-At,0.2,61.5,135,Charles De Ketelaere,23.0,"M (C), AM (LC), ST (C)",Milan,1878.0,125000.0,88500000.0,95.0
+37063644,scouting,VOL-At,0.197,60.7,135,Jurriën Timber,23.0,"D (RLC), WB (R), DM",Ajax,1907.0,76000.0,84000000.0,87.952
+37073317,scouting,VOL-At,0.165,60.0,135,Kenneth Taylor,22.0,"DM, M/AM (C)",Arsenal,1741.0,155000.0,,
+14157184,scouting,VOL-At,0.164,59.3,135,Alexis Mac Allister,26.0,"DM, M/AM (C), ST (C)",Liverpool,1520.0,105000.0,51000000.0,56.46
+24016925,scouting,VOL-At,0.128,58.5,135,Mateo Kovačić,30.0,"DM, M/AM (C)",Chelsea,1545.0,175000.0,56000000.0,65.1
+13174979,scouting,VOL-At,0.12,57.8,135,Yves Bissouma,28.0,"DM, M (C)",Newcastle,1940.0,98000.0,119000000.0,124.096
+78074594,scouting,VOL-At,0.116,57.0,135,Federico Valverde,26.0,"DM, M (RC), AM (R)",Real Madrid,1613.0,350000.0,169000000.0,187.2
+29232937,scouting,VOL-At,0.105,56.3,135,Jude Bellingham,21.0,"DM, M/AM (C)",Dortmund,1931.0,63000.0,103000000.0,106.276
+67047092,scouting,VOL-At,0.097,55.6,135,Koke,33.0,"DM, M (RLC)",Atlético de Madrid,1791.0,120000.0,34000000.0,40.24
+85140676,scouting,VOL-At,0.087,54.8,135,Naby Keïta,29.0,"DM, M (C)",Liverpool,586.0,130000.0,57000000.0,63.76
+48032338,scouting,VOL-At,0.08,54.1,135,Ismaël Bennacer,27.0,"DM, M (C)",Milan,1710.0,150000.0,321500000.0,329.3
+55041632,scouting,VOL-At,0.076,53.3,135,Bernardo Silva,30.0,"M/AM (RC), ST (C)",Man City,2206.0,250000.0,,
+91193048,scouting,VOL-At,0.039,52.6,135,Florian Wirtz,21.0,M/AM (C),Bayer Leverkusen,1602.0,74000.0,77500000.0,81.348
+67258817,scouting,VOL-At,0.031,51.9,135,Hugo Guillamón,24.0,"D (C), DM, M (C)",Valencia,1700.0,54000.0,46000000.0,48.808
+85028014,scouting,VOL-At,0.023,51.1,135,Paul Pogba,31.0,"DM, M/AM (LC)",Juventus,1872.0,170000.0,,
+24016529,scouting,VOL-At,0.016,50.4,135,Marcelo Brozović,32.0,"DM, M (C)",Inter,1719.0,185000.0,,
+28104124,scouting,VOL-At,0.016,49.6,135,Trent Alexander-Arnold,26.0,"D/WB (R), M (RC)",Liverpool,1658.0,185000.0,143500000.0,153.12
+43298481,scouting,VOL-At,0.013,48.9,135,Sandro Tonali,24.0,"DM, M (C)",Milan,1901.0,130000.0,168500000.0,175.26
+67216396,scouting,VOL-At,0.001,48.1,135,Fabián,28.0,"DM, M/AM (C)",Paris Saint-Germain,1613.0,135000.0,156500000.0,163.52
+67211760,scouting,VOL-At,-0.011,47.4,135,Mikel Merino,28.0,"D (C), DM, M (C)",Man City,978.0,115000.0,28000000.0,33.98
+28108035,scouting,VOL-At,-0.012,46.7,135,Reece James,25.0,"D (RC), WB (R), DM",Chelsea,2321.0,250000.0,,
+28093567,scouting,VOL-At,-0.027,45.9,135,James Maddison,28.0,"M (LC), AM (RLC)",Leicester,2300.0,110000.0,46000000.0,51.72
+91151081,scouting,VOL-At,-0.039,45.2,135,Kai Havertz,25.0,"M/AM (C), ST (C)",Chelsea,1999.0,200000.0,80000000.0,90.4
+18097160,scouting,VOL-At,-0.043,44.4,135,Albert Sambi Lokonga,25.0,"DM, M (C)",Bayern München,720.0,97000.0,35500000.0,40.544
+19183676,scouting,VOL-At,-0.059,43.7,135,Fabinho,31.0,"D (RC), WB (R), DM, M (C)",Liverpool,1463.0,180000.0,,
+43026579,scouting,VOL-At,-0.064,43.0,135,Marco Verratti,32.0,"DM, M (C)",Paris Saint-Germain,1071.0,175000.0,31500000.0,40.6
+156772,scouting,VOL-At,-0.066,42.2,135,Toni Kroos,35.0,"DM, M (C)",Liverpool,2091.0,185000.0,2054000.0,11.674
+91104807,scouting,VOL-At,-0.077,41.5,135,Leon Goretzka,29.0,"DM, M/AM (C)",Bayern München,1637.0,230000.0,244500000.0,256.46
+28103590,scouting,VOL-At,-0.08,40.7,135,Mason Mount,26.0,"M (C), AM (RLC)",Chelsea,2188.0,175000.0,75000000.0,84.1
+67217524,scouting,VOL-At,-0.093,40.0,135,Rodri,28.0,"DM, M (C)",Man City,2159.0,245000.0,85000000.0,97.74
+19371031,scouting,VOL-At,-0.094,39.3,135,João Gomes,23.0,"DM, M (C)",Real Madrid,877.0,92000.0,24500000.0,29.284
+48030711,scouting,VOL-At,-0.097,38.5,135,André-Franck Zambo Anguissa,29.0,"DM, M (C)",Napoli,1725.0,115000.0,59500000.0,65.48
+16191724,scouting,VOL-At,-0.098,37.8,135,Nicolas Seiwald,23.0,"DM, M (C)",Arsenal,1819.0,72000.0,,
+18077264,scouting,VOL-At,-0.099,37.0,135,Youri Tielemans,27.0,"DM, M (C)",Leicester,1897.0,130000.0,80500000.0,87.26
+49056243,scouting,VOL-At,-0.11,36.3,135,Eduardo Camavinga,22.0,"DM, M (C)",Real Madrid,682.0,195000.0,54500000.0,64.64
+16147660,scouting,VOL-At,-0.113,35.6,135,Xaver Schlager,27.0,"DM, M (C)",Newcastle,1951.0,135000.0,93500000.0,100.52
+14094572,scouting,VOL-At,-0.117,34.8,135,Rodrigo Bentancur,27.0,"DM, M (C)",Tottenham,1777.0,115000.0,95000000.0,100.98
+71081391,scouting,VOL-At,-0.173,34.1,135,Oleksandr Zinchenko,28.0,"D/WB (L), DM, M/AM (RLC)",Arsenal,1725.0,120000.0,193000000.0,199.24
+37064720,scouting,VOL-At,-0.178,33.3,135,Lutsharel Geertruida,24.0,"D (RC), WB (R), DM",Tottenham,1873.0,78000.0,35000000.0,39.056
+83188780,scouting,VOL-At,-0.18,32.6,135,Matheus Nunes,26.0,"DM, M/AM (C)",Wolves,1892.0,100000.0,62000000.0,67.2
+43167354,scouting,VOL-At,-0.182,31.9,135,Manuel Locatelli,27.0,"DM, M (C)",Juventus,1623.0,165000.0,144000000.0,152.58
+16010162,scouting,VOL-At,-0.185,31.1,135,David Alaba,32.0,"D (LC), WB (L), M (C)",Real Madrid,1601.0,350000.0,,
+19297055,scouting,VOL-At,-0.187,30.4,135,Bruno Guimarães,27.0,"DM, M (C)",Newcastle,2073.0,160000.0,120500000.0,128.82
+85140301,scouting,VOL-At,-0.199,29.6,135,Christopher Nkunku,27.0,"M/AM (RLC), ST (C)",Liverpool,1631.0,190000.0,155500000.0,165.38
+37057982,squad,VOL-At,-0.21,28.9,135,Teun Koopmeiners,26.0,"DM, M (C)",Man Utd,1527.0,50000.0,73000000.0,75.6
+67196198,scouting,VOL-At,-0.225,28.1,135,Marcos Llorente,29.0,"WB (R), DM, M (RC), AM (C)",Atlético de Madrid,1675.0,135000.0,73000000.0,80.02
+91003875,scouting,VOL-At,-0.237,27.4,135,İlkay Gündogan,34.0,"DM, M/AM (C)",Man City,771.0,165000.0,4900000.0,13.48
+37047745,scouting,VOL-At,-0.248,26.7,135,Frenkie de Jong,27.0,"D (C), DM, M (C)",Man City,2097.0,275000.0,216500000.0,230.8
+14043255,scouting,VOL-At,-0.275,25.9,135,Guido Rodríguez,30.0,"DM, M (C)",Chelsea,1230.0,82000.0,38000000.0,42.264
+43269242,scouting,VOL-At,-0.29,25.2,135,Tommaso Pobega,25.0,"DM, M (C)",Milan,2032.0,78000.0,28000000.0,32.056
+37025551,scouting,VOL-At,-0.316,24.4,135,Nathan Aké,29.0,"D (LC), DM",Man City,2025.0,110000.0,25500000.0,31.22
+49047065,scouting,VOL-At,-0.357,23.7,135,Mohamed Simakan,24.0,"D (RC), WB (R), DM",Bayern München,1029.0,130000.0,58500000.0,65.26
+19061518,scouting,VOL-At,-0.364,23.0,135,Casemiro,32.0,"DM, M (C)",Juventus,1804.0,275000.0,,
+29141472,scouting,VOL-At,-0.401,22.2,135,Benjamin White,27.0,"D (RC), DM",Arsenal,1930.0,90000.0,,
+29076100,scouting,VOL-At,-0.409,21.5,135,James Ward-Prowse,30.0,"DM, M (C)",Southampton,2231.0,55000.0,18250000.0,21.11
+43201830,scouting,VOL-At,-0.427,20.7,135,Lucas Torreira,28.0,"DM, M (C)",Inter,1301.0,140000.0,61500000.0,68.78
+19163495,scouting,VOL-At,-0.449,20.0,135,Marquinhos,30.0,"D (C), DM",Paris Saint-Germain,2091.0,275000.0,270500000.0,284.8
+85081880,scouting,VOL-At,-0.457,19.3,135,N'Golo Kanté,33.0,"DM, M (C)",Chelsea,1916.0,220000.0,19250000.0,30.69
+28106491,scouting,VOL-At,-0.469,18.5,135,Declan Rice,25.0,"D (C), DM, M (C)",West Ham,1213.0,110000.0,75500000.0,81.22
+55070285,scouting,VOL-At,-0.479,17.8,135,João Palhinha,29.0,"D (C), DM, M (C)",Fulham,2257.0,60000.0,77000000.0,80.12
+96102946,squad,VOL-At,-0.486,17.0,135,Jakub Kiwior,24.0,"D (LC), WB (L), DM",Porto,1355.0,30000.0,36500000.0,38.06
+28060397,scouting,VOL-At,-0.514,16.3,135,John Stones,30.0,"D (C), DM",Man City,1518.0,200000.0,296000000.0,306.4
+67022040,scouting,VOL-At,-0.516,15.6,135,Thiago,33.0,"DM, M/AM (C)",Liverpool,1803.0,225000.0,23500000.0,35.2
+91107360,scouting,VOL-At,-0.527,14.8,135,Niklas Süle,29.0,"D (RC), DM",Dortmund,1213.0,165000.0,120500000.0,129.08
+16182894,scouting,VOL-At,-0.555,14.1,135,Dayot Upamecano,26.0,"D (C), DM",Bayern München,1699.0,275000.0,180000000.0,194.3
+2000030130,squad,VOL-At,-0.595,13.3,135,João Neves,20.0,"DM, M/AM (C)",Montpellier,1179.0,1300.0,61000000.0,61.0676
+83169817,scouting,VOL-At,-0.617,12.6,135,Florentino Luís,25.0,"DM, M (C)",Newcastle,1101.0,100000.0,49500000.0,54.7
+29115800,scouting,VOL-At,-0.672,11.9,135,Joe Gomez,27.0,"D (RLC), DM",Liverpool,1856.0,170000.0,145500000.0,154.34
+78085068,scouting,VOL-At,-0.744,11.1,135,Ronald Araujo,25.0,"D (C), DM",Barcelona,1805.0,165000.0,116000000.0,124.58
+63013145,scouting,VOL-At,-0.765,10.4,135,Milan Škriniar,29.0,"D (C), DM",Inter,2185.0,180000.0,205000000.0,214.36
+85075595,scouting,VOL-At,-0.777,9.6,135,Kurt Zouma,30.0,"D (RC), DM",West Ham,2515.0,110000.0,56500000.0,62.22
+43500755,scouting,VOL-At,-0.787,8.9,135,Giorgio Scalvini,21.0,"D (C), DM",Chelsea,1092.0,88000.0,101000000.0,105.576
+92088306,scouting,VOL-At,-0.803,8.1,135,Nico Schlotterbeck,25.0,"D (LC), DM",Newcastle,2226.0,78000.0,88000000.0,92.056
+49038271,scouting,VOL-At,-0.818,7.4,135,Maxence Lacroix,24.0,"D (C), DM",Wolfsburg,1700.0,89000.0,32500000.0,37.128
+51054011,scouting,VOL-At,-0.833,6.7,135,Edson Álvarez,27.0,"D (C), DM, M (C)",Ajax,1869.0,73000.0,59000000.0,62.796
+48037822,scouting,VOL-At,-0.862,5.9,135,Ibrahima Konaté,25.0,"D (C), DM",Liverpool,2145.0,105000.0,50500000.0,55.96
+78060464,scouting,VOL-At,-0.888,5.2,135,José Giménez,29.0,"D (C), DM",Atlético de Madrid,2005.0,90000.0,27000000.0,31.68
+67217522,scouting,VOL-At,-0.922,4.4,135,Pau Torres,27.0,"D (C), DM",Villarreal,1477.0,100000.0,60500000.0,65.7
+14186894,scouting,VOL-At,-1.012,3.7,135,Juan Foyth,27.0,"D (RC), DM",Liverpool,1875.0,120000.0,112500000.0,118.74
+18091791,scouting,VOL-At,-1.078,3.0,135,Wilfred Ndidi,28.0,"D (C), DM, M (C)",Leicester,1798.0,90000.0,31000000.0,35.68
+27066387,scouting,VOL-At,-1.116,2.2,135,Andreas Christensen,28.0,"D (RC), DM, M (C)",Napoli,1969.0,150000.0,78500000.0,86.3
+55032265,scouting,VOL-At,-1.182,1.5,135,Eric Dier,30.0,"D (C), DM",Tottenham,2511.0,105000.0,11500000.0,16.96
+2000182819,squad,VOL-At,-2.56,0.7,135,Leny Yoro,19.0,"D (C), DM",APOEL,720.0,5500.0,47500000.0,47.786
+29125343,squad,WCB-Su,1.126,100.0,74,Scott McTominay,28.0,"D (C), DM, M (C)",Man Utd,1115.0,50000.0,42000000.0,44.6
+61070563,scouting,WCB-Su,0.999,98.6,74,Kieran Tierney,27.0,"D (RLC), WB (L)",Arsenal,1513.0,110000.0,,
+2000032706,squad,WCB-Su,0.819,97.3,74,Álvaro Fernández,21.0,"D (LC), WB (L)",Man Utd,667.0,4600.0,37000000.0,37.2392
+45095490,scouting,WCB-Su,0.767,95.9,74,Takehiro Tomiyasu,26.0,"D (RLC), WB (RL)",Arsenal,1852.0,150000.0,182500000.0,190.3
+48036304,scouting,WCB-Su,0.665,94.6,74,Jules Koundé,26.0,"D (RC), WB (R)",Barcelona,1838.0,325000.0,134000000.0,150.9
+28108035,scouting,WCB-Su,0.578,93.2,74,Reece James,25.0,"D (RC), WB (R), DM",Chelsea,2321.0,250000.0,,
+37063644,scouting,WCB-Su,0.544,91.9,74,Jurriën Timber,23.0,"D (RLC), WB (R), DM",Ajax,1907.0,76000.0,84000000.0,87.952
+86066853,squad,WCB-Su,0.481,90.5,74,Piero Hincapié,23.0,D (LC),Man Utd,1027.0,40000.0,71000000.0,73.08
+49037900,scouting,WCB-Su,0.476,89.2,74,Wesley Fofana,24.0,D (C),Chelsea,2279.0,230000.0,,
+16010162,scouting,WCB-Su,0.463,87.8,74,David Alaba,32.0,"D (LC), WB (L), M (C)",Real Madrid,1601.0,350000.0,,
+37025551,scouting,WCB-Su,0.44,86.5,74,Nathan Aké,29.0,"D (LC), DM",Man City,2025.0,110000.0,25500000.0,31.22
+16182894,scouting,WCB-Su,0.426,85.1,74,Dayot Upamecano,26.0,"D (C), DM",Bayern München,1699.0,275000.0,180000000.0,194.3
+19183676,scouting,WCB-Su,0.379,83.8,74,Fabinho,31.0,"D (RC), WB (R), DM, M (C)",Liverpool,1463.0,180000.0,,
+83261910,scouting,WCB-Su,0.335,82.4,74,Nuno Mendes,22.0,"D (LC), WB (L)",Paris Saint-Germain,1709.0,210000.0,,
+13196616,scouting,WCB-Su,0.303,81.1,74,Edmond Tapsoba,25.0,D (C),Tottenham,577.0,105000.0,39000000.0,44.46
+85075627,scouting,WCB-Su,0.287,79.7,74,Raphaël Varane,31.0,D (C),Barcelona,1444.0,325000.0,150000000.0,166.9
+2000199255,squad,WCB-Su,0.271,78.4,74,João Fonseca,18.0,D (C),Man Utd,537.0,9500.0,34000000.0,34.494
+49045184,scouting,WCB-Su,0.25,77.0,74,Pierre Kalulu,24.0,D (RC),Milan,2430.0,110000.0,96000000.0,101.72
+67258817,scouting,WCB-Su,0.239,75.7,74,Hugo Guillamón,24.0,"D (C), DM, M (C)",Valencia,1700.0,54000.0,46000000.0,48.808
+85141999,scouting,WCB-Su,0.232,74.3,74,Presnel Kimpembe,29.0,D (C),Paris Saint-Germain,1953.0,165000.0,265500000.0,274.08
+24058106,squad,WCB-Su,0.222,73.0,74,Josip Šutalo,24.0,D (C),Man Utd,1877.0,61000.0,65000000.0,68.172
+37064720,scouting,WCB-Su,0.22,71.6,74,Lutsharel Geertruida,24.0,"D (RC), WB (R), DM",Tottenham,1873.0,78000.0,35000000.0,39.056
+43500755,scouting,WCB-Su,0.196,70.3,74,Giorgio Scalvini,21.0,"D (C), DM",Chelsea,1092.0,88000.0,101000000.0,105.576
+24060473,squad,WCB-Su,0.179,68.9,74,Joško Gvardiol,22.0,D (LC),Man Utd,1768.0,69000.0,141000000.0,144.588
+28060397,scouting,WCB-Su,0.147,67.6,74,John Stones,30.0,"D (C), DM",Man City,1518.0,200000.0,296000000.0,306.4
+29141472,scouting,WCB-Su,0.134,66.2,74,Benjamin White,27.0,"D (RC), DM",Arsenal,1930.0,90000.0,,
+62191195,scouting,WCB-Su,0.133,64.9,74,Nikola Milenković,27.0,D (RC),Newcastle,1842.0,78000.0,53000000.0,57.056
+96102946,squad,WCB-Su,0.062,63.5,74,Jakub Kiwior,24.0,"D (LC), WB (L), DM",Porto,1355.0,30000.0,36500000.0,38.06
+85051083,scouting,WCB-Su,0.057,62.2,74,Kalidou Koulibaly,33.0,D (C),Chelsea,1380.0,210000.0,39000000.0,49.92
+78016342,scouting,WCB-Su,0.03,60.8,74,Sebastián Coates,34.0,D (C),Sporting CP,2098.0,60000.0,,
+89063073,scouting,WCB-Su,0.029,59.5,74,Kim Min-Jae,28.0,D (C),Paris Saint-Germain,2121.0,115000.0,81000000.0,86.98
+19163495,scouting,WCB-Su,0.019,58.1,74,Marquinhos,30.0,"D (C), DM",Paris Saint-Germain,2091.0,275000.0,270500000.0,284.8
+37024025,scouting,WCB-Su,0.01,56.8,74,Virgil van Dijk,33.0,D (C),Liverpool,2443.0,250000.0,,
+29115800,scouting,WCB-Su,0.007,55.4,74,Joe Gomez,27.0,"D (RLC), DM",Liverpool,1856.0,170000.0,145500000.0,154.34
+48037822,scouting,WCB-Su,-0.013,54.1,74,Ibrahima Konaté,25.0,"D (C), DM",Liverpool,2145.0,105000.0,50500000.0,55.96
+43500130,scouting,WCB-Su,-0.014,52.7,74,Diego Coppola,21.0,D (C),Hellas Verona,1890.0,15250.0,39500000.0,40.293
+49047065,scouting,WCB-Su,-0.014,51.4,74,Mohamed Simakan,24.0,"D (RC), WB (R), DM",Bayern München,1029.0,130000.0,58500000.0,65.26
+67215284,scouting,WCB-Su,-0.032,50.0,74,Marc Cucurella,26.0,"D (LC), WB/M/AM (L)",Chelsea,1758.0,110000.0,151000000.0,156.72
+55070285,scouting,WCB-Su,-0.035,48.6,74,João Palhinha,29.0,"D (C), DM, M (C)",Fulham,2257.0,60000.0,77000000.0,80.12
+85085378,scouting,WCB-Su,-0.037,47.3,74,Aymeric Laporte,30.0,D (C),Man City,1879.0,175000.0,189500000.0,198.6
+28108033,scouting,WCB-Su,-0.041,45.9,74,Marc Guéhi,24.0,D (C),Crystal Palace,2131.0,59000.0,80000000.0,83.068
+28097980,scouting,WCB-Su,-0.062,44.6,74,Fikayo Tomori,27.0,D (C),Milan,2130.0,140000.0,161500000.0,168.78
+92088306,scouting,WCB-Su,-0.088,43.2,74,Nico Schlotterbeck,25.0,"D (LC), DM",Newcastle,2226.0,78000.0,88000000.0,92.056
+55070299,scouting,WCB-Su,-0.09,41.9,74,Rúben Dias,27.0,D (C),Man City,2319.0,245000.0,,
+29036189,squad,WCB-Su,-0.14,40.5,74,Lewis Dunk,33.0,D (C),Man Utd,486.0,36000.0,3000000.0,4.872
+85075595,scouting,WCB-Su,-0.156,39.2,74,Kurt Zouma,30.0,"D (RC), DM",West Ham,2515.0,110000.0,56500000.0,62.22
+67197145,scouting,WCB-Su,-0.158,37.8,74,Lucas Hernández,28.0,D (LC),Real Madrid,903.0,220000.0,47000000.0,58.44
+83320135,scouting,WCB-Su,-0.166,36.5,74,António Silva,21.0,D (C),Benfica,1772.0,91000.0,56500000.0,61.232
+43252460,scouting,WCB-Su,-0.167,35.1,74,Alessandro Bastoni,25.0,D (C),Inter,2134.0,89000.0,68500000.0,73.128
+51054011,scouting,WCB-Su,-0.187,33.8,74,Edson Álvarez,27.0,"D (C), DM, M (C)",Ajax,1869.0,73000.0,59000000.0,62.796
+78085068,scouting,WCB-Su,-0.194,32.4,74,Ronald Araujo,25.0,"D (C), DM",Barcelona,1805.0,165000.0,116000000.0,124.58
+48044499,scouting,WCB-Su,-0.204,31.1,74,Jean-Clair Todibo,25.0,D (C),Arsenal,2100.0,125000.0,119000000.0,125.5
+19273276,scouting,WCB-Su,-0.205,29.7,74,Éder Militão,26.0,D (RC),Real Madrid,1980.0,275000.0,140000000.0,154.3
+27066387,scouting,WCB-Su,-0.212,28.4,74,Andreas Christensen,28.0,"D (RC), DM, M (C)",Napoli,1969.0,150000.0,78500000.0,86.3
+14186894,scouting,WCB-Su,-0.226,27.0,74,Juan Foyth,27.0,"D (RC), DM",Liverpool,1875.0,120000.0,112500000.0,118.74
+98031331,scouting,WCB-Su,-0.244,25.7,74,Manuel Akanji,29.0,D (RC),Chelsea,1645.0,73000.0,93000000.0,96.796
+91107360,scouting,WCB-Su,-0.251,24.3,74,Niklas Süle,29.0,"D (RC), DM",Dortmund,1213.0,165000.0,120500000.0,129.08
+37055843,squad,WCB-Su,-0.253,23.0,74,Matthijs de Ligt,25.0,D (C),Man Utd,1768.0,125000.0,67000000.0,73.5
+78060464,scouting,WCB-Su,-0.267,21.6,74,José Giménez,29.0,"D (C), DM",Atlético de Madrid,2005.0,90000.0,27000000.0,31.68
+92023410,scouting,WCB-Su,-0.272,20.3,74,Antonio Rüdiger,31.0,D (C),Real Madrid,1292.0,210000.0,119000000.0,129.92
+18091791,scouting,WCB-Su,-0.275,18.9,74,Wilfred Ndidi,28.0,"D (C), DM, M (C)",Leicester,1798.0,90000.0,31000000.0,35.68
+49038942,scouting,WCB-Su,-0.292,17.6,74,Benoît Badiashile,23.0,D (C),Monaco,2358.0,41000.0,39500000.0,41.632
+67217522,scouting,WCB-Su,-0.402,16.2,74,Pau Torres,27.0,"D (C), DM",Villarreal,1477.0,100000.0,60500000.0,65.7
+49038271,scouting,WCB-Su,-0.436,14.9,74,Maxence Lacroix,24.0,"D (C), DM",Wolfsburg,1700.0,89000.0,32500000.0,37.128
+63013145,scouting,WCB-Su,-0.448,13.5,74,Milan Škriniar,29.0,"D (C), DM",Inter,2185.0,180000.0,205000000.0,214.36
+43372285,scouting,WCB-Su,-0.453,12.2,74,Caleb Okoli,23.0,D (C),Atalanta,2250.0,63000.0,50000000.0,53.276
+14130029,scouting,WCB-Su,-0.466,10.8,74,Cristian Romero,26.0,D (C),Tottenham,2122.0,175000.0,37000000.0,46.1
+55032265,scouting,WCB-Su,-0.498,9.5,74,Eric Dier,30.0,"D (C), DM",Tottenham,2511.0,105000.0,11500000.0,16.96
+37047745,scouting,WCB-Su,-0.505,8.1,74,Frenkie de Jong,27.0,"D (C), DM, M (C)",Man City,2097.0,275000.0,216500000.0,230.8
+67211760,scouting,WCB-Su,-0.576,6.8,74,Mikel Merino,28.0,"D (C), DM, M (C)",Man City,978.0,115000.0,28000000.0,33.98
+28106491,scouting,WCB-Su,-0.642,5.4,74,Declan Rice,25.0,"D (C), DM, M (C)",West Ham,1213.0,110000.0,75500000.0,81.22
+19242094,scouting,WCB-Su,-0.738,4.1,74,Gabriel,27.0,D (C),Arsenal,2020.0,100000.0,257000000.0,262.2
+19270493,scouting,WCB-Su,-0.788,2.7,74,Bremer,27.0,D (C),Juventus,2097.0,200000.0,136500000.0,146.9
+2000182819,squad,WCB-Su,-1.278,1.4,74,Leny Yoro,19.0,"D (C), DM",APOEL,720.0,5500.0,47500000.0,47.786

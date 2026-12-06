@@ -1,0 +1,50 @@
+uid,source,role,role_score,role_pct,pool_size,name,age,position,club,mins,wage_per_week,cost_fee,cost_m,mes
+43316850,scouting,AF-At,0.218,73.2,71,Giacomo Raspadori,24.0,"AM (LC), ST (C)",Napoli,484.0,110000.0,74500000.0,80.22,0.912
+67295650,scouting,AF-At,0.124,63.4,71,Yeremy Pino,22.0,"AM (RLC), ST (C)",Villarreal,2272.0,135000.0,115000000.0,122.02,0.52
+19306929,scouting,AF-At,0.171,66.2,71,Rodrygo,24.0,"M (R), AM (RL), ST (C)",Real Madrid,1746.0,275000.0,120000000.0,134.3,0.493
+89056845,scouting,AF-At,0.217,71.8,71,Ferran Torres,24.0,"M (R), AM (RLC), ST (C)",Barcelona,1848.0,130000.0,142000000.0,148.76,0.483
+62182055,scouting,AF-At,0.439,85.9,71,Dušan Vlahović,24.0,ST (C),Juventus,1899.0,235000.0,210000000.0,222.22,0.387
+43500130,scouting,BPD-Co,0.291,75.7,74,Diego Coppola,21.0,D (C),Hellas Verona,1890.0,15250.0,39500000.0,40.293,1.879
+28108033,scouting,BPD-Co,0.266,71.6,74,Marc Guéhi,24.0,D (C),Crystal Palace,2131.0,59000.0,80000000.0,83.068,0.862
+43500755,scouting,BPD-Co,0.323,79.7,74,Giorgio Scalvini,21.0,"D (C), DM",Chelsea,1092.0,88000.0,101000000.0,105.576,0.755
+49045184,scouting,BPD-Co,0.234,67.6,74,Pierre Kalulu,24.0,D (RC),Milan,2430.0,110000.0,96000000.0,101.72,0.665
+53167331,scouting,CWB-At,0.345,75.7,107,Tobias Gulliksen,21.0,M/AM (LC),Nice,1764.0,8750.0,50000000.0,50.455,1.5
+28113828,scouting,CWB-At,0.2,63.6,107,Jeremie Frimpong,24.0,"D/WB (RL), M (R)",Bayer Leverkusen,2184.0,85000.0,55000000.0,59.42,1.07
+37063644,scouting,CWB-At,0.255,68.2,107,Jurriën Timber,23.0,"D (RLC), WB (R), DM",Ajax,1907.0,76000.0,84000000.0,87.952,0.775
+20041862,scouting,CWB-At,0.393,80.4,107,Alphonso Davies,24.0,D/WB/M/AM (L),Bayern München,1543.0,250000.0,140000000.0,153.0,0.525
+43426047,scouting,CWB-At,0.25,67.3,107,Destiny Udogie,22.0,D/WB/M (L),Tottenham,1959.0,165000.0,227000000.0,235.58,0.286
+19371031,scouting,DM-De,0.468,82.5,103,João Gomes,23.0,"DM, M (C)",Real Madrid,877.0,92000.0,24500000.0,29.284,2.817
+67276127,scouting,DM-De,0.129,60.2,103,Nico,23.0,"DM, M/AM (C)",Barcelona,1149.0,23000.0,21750000.0,22.946,2.624
+49038271,scouting,DM-De,0.48,86.4,103,Maxence Lacroix,24.0,"D (C), DM",Wolfsburg,1700.0,89000.0,32500000.0,37.128,2.327
+67258817,scouting,DM-De,0.527,89.3,103,Hugo Guillamón,24.0,"D (C), DM, M (C)",Valencia,1700.0,54000.0,46000000.0,48.808,1.83
+37064720,scouting,DM-De,0.192,62.1,103,Lutsharel Geertruida,24.0,"D (RC), WB (R), DM",Tottenham,1873.0,78000.0,35000000.0,39.056,1.59
+62201068,scouting,DM-De,0.459,80.6,103,Ivan Ilić,23.0,"DM, M/AM (C)",Atlético de Madrid,1605.0,57000.0,53500000.0,56.464,1.427
+49047065,scouting,DM-De,0.291,70.9,103,Mohamed Simakan,24.0,"D (RC), WB (R), DM",Bayern München,1029.0,130000.0,58500000.0,65.26,1.086
+43500755,scouting,DM-De,0.711,97.1,103,Giorgio Scalvini,21.0,"D (C), DM",Chelsea,1092.0,88000.0,101000000.0,105.576,0.92
+37063644,scouting,DM-De,0.447,79.6,103,Jurriën Timber,23.0,"D (RLC), WB (R), DM",Ajax,1907.0,76000.0,84000000.0,87.952,0.905
+49038952,scouting,DM-De,0.23,63.1,103,Khephren Thuram,23.0,"DM, M (C)",Nice,2262.0,72000.0,99000000.0,102.744,0.614
+43316850,scouting,SS-At,0.445,84.5,142,Giacomo Raspadori,24.0,"AM (LC), ST (C)",Napoli,484.0,110000.0,74500000.0,80.22,1.053
+72051281,scouting,SS-At,0.321,75.4,142,Giovanni Reyna,22.0,M/AM (LC),Dortmund,1934.0,69000.0,82000000.0,85.588,0.881
+28109599,scouting,SS-At,0.423,83.1,142,Emile Smith Rowe,24.0,"M (C), AM (RLC)",Arsenal,1857.0,130000.0,96000000.0,102.76,0.809
+71101331,scouting,SS-At,0.288,73.2,142,Mykhaylo Mudryk,24.0,"M (L), AM (RLC)",Shakhtar,1677.0,5000.0,95000000.0,95.26,0.768
+28122642,scouting,SS-At,0.686,93.7,142,Bukayo Saka,23.0,AM (RL),Arsenal,1738.0,195000.0,119000000.0,129.14,0.726
+67295650,scouting,SS-At,0.464,87.3,142,Yeremy Pino,22.0,"AM (RLC), ST (C)",Villarreal,2272.0,135000.0,115000000.0,122.02,0.715
+19306929,scouting,SS-At,0.414,82.4,142,Rodrygo,24.0,"M (R), AM (RL), ST (C)",Real Madrid,1746.0,275000.0,120000000.0,134.3,0.614
+29179717,scouting,SS-At,0.19,64.8,142,Pedro Neto,24.0,"AM (RLC), ST (C)",Wolves,2169.0,145000.0,99000000.0,106.54,0.608
+13200568,scouting,SS-At,0.183,63.4,142,Mohammed Kudus,24.0,"M/AM (C), ST (C)",Ajax,1618.0,62000.0,120500000.0,123.724,0.512
+89056845,scouting,SS-At,0.287,72.5,142,Ferran Torres,24.0,"M (R), AM (RLC), ST (C)",Barcelona,1848.0,130000.0,142000000.0,148.76,0.487
+16254093,scouting,VOL-At,0.529,83.7,135,Luka Sučić,22.0,"M (C), AM (RC)",Red Bull Salzburg,1090.0,21000.0,16000000.0,17.092,4.897
+67276127,scouting,VOL-At,0.416,77.8,135,Nico,23.0,"DM, M/AM (C)",Barcelona,1149.0,23000.0,21750000.0,22.946,3.391
+37061602,scouting,VOL-At,0.567,85.2,135,Orkun Kökçü,24.0,"DM, M/AM (C)",Feyenoord,1949.0,11250.0,32000000.0,32.585,2.615
+53167331,scouting,VOL-At,0.575,86.7,135,Tobias Gulliksen,21.0,M/AM (LC),Nice,1764.0,8750.0,50000000.0,50.455,1.718
+75045691,scouting,VOL-At,0.354,74.1,135,Marcelino Núñez,24.0,M/AM (C),Norwich,1908.0,57000.0,45000000.0,47.964,1.545
+62201068,scouting,VOL-At,0.318,71.9,135,Ivan Ilić,23.0,"DM, M/AM (C)",Atlético de Madrid,1605.0,57000.0,53500000.0,56.464,1.273
+14229525,scouting,VOL-At,0.42,79.3,135,Enzo Fernández,23.0,"DM, M/AM (C)",Benfica,1955.0,89000.0,66000000.0,70.628,1.123
+72051281,scouting,VOL-At,0.707,94.8,135,Giovanni Reyna,22.0,M/AM (LC),Dortmund,1934.0,69000.0,82000000.0,85.588,1.108
+27156352,scouting,VOL-At,0.694,92.6,135,Maurits Kjærgaard,21.0,"M/AM (C), ST (C)",Tottenham,2116.0,87000.0,91000000.0,95.524,0.969
+28109599,scouting,VOL-At,0.738,96.3,135,Emile Smith Rowe,24.0,"M (C), AM (RLC)",Arsenal,1857.0,130000.0,96000000.0,102.76,0.937
+37064720,scouting,WCB-Su,0.22,71.6,74,Lutsharel Geertruida,24.0,"D (RC), WB (R), DM",Tottenham,1873.0,78000.0,35000000.0,39.056,1.833
+67258817,scouting,WCB-Su,0.239,75.7,74,Hugo Guillamón,24.0,"D (C), DM, M (C)",Valencia,1700.0,54000.0,46000000.0,48.808,1.551
+37063644,scouting,WCB-Su,0.544,91.9,74,Jurriën Timber,23.0,"D (RLC), WB (R), DM",Ajax,1907.0,76000.0,84000000.0,87.952,1.045
+49045184,scouting,WCB-Su,0.25,77.0,74,Pierre Kalulu,24.0,D (RC),Milan,2430.0,110000.0,96000000.0,101.72,0.757
+43500755,scouting,WCB-Su,0.196,70.3,74,Giorgio Scalvini,21.0,"D (C), DM",Chelsea,1092.0,88000.0,101000000.0,105.576,0.666
