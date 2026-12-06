@@ -130,6 +130,15 @@ Writes `reports/scout_<ROLE>.md`, a top-10 dossier for the role. For each target
 
 Valid roles: `SK-Su`, `BPD-Co`, `WCB-Su`, `DM-De`, `VOL-At`, `CWB-At`, `SS-At`, `AF-At`.
 
+### `vol_benchmarks.py`
+```powershell
+python scripts/vol_benchmarks.py
+```
+Screens every player with 1,000+ minutes against per-90 benchmarks for an attacking Segundo Volante. Writes `reports/vol_benchmarks.md`.
+
+- **Benchmarks (9):** progressive passes, open-play key passes, pass %, shots, non-penalty xG, dribbles, possession won, interceptions and tackles attempted.
+- **Output:** players are split into DM-capable and M (C)-only (who would need DM retraining). Each player shows how many benchmarks they meet and which ones they miss.
+
 ### `compare.py`
 ```powershell
 python scripts/compare.py "João Gomes vs Jordan Henderson"
