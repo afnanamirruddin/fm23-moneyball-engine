@@ -3,6 +3,7 @@ Usage: python scripts/score_roles.py  (run parse_fm.py first)
 Outputs in reports/: role_scores.csv, recruitment_targets.csv, sell_flags.csv, top_targets_mes.png
 """
 import re
+import sys
 import warnings
 from pathlib import Path
 
@@ -12,6 +13,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 warnings.filterwarnings("ignore", category=pd.errors.PerformanceWarning)  # 117-col CSVs; harmless
+sys.stdout.reconfigure(encoding="utf-8")  # player names (Ilić, Šeško) crash cp1252 consoles
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA, REPORTS = ROOT / "data", ROOT / "reports"

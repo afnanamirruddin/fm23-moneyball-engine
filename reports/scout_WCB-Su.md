@@ -5,13 +5,13 @@ Pool: 74 players with ≥450 mins · Filter: age 18–24, role ≥60th pct, pric
 Weights: `tck_per90` 15, `int_per90` 15, `pr_passes_per90` 15, `tck_r` 10, `hdrs_w_per90` 10, `drb_per90` 10, `pres_c_per90` 10, `pas_pct` 10, `cr_c_per90` 5
 
 ## Shortlist
-| name | age | club | role_pct | fee £M | wage £K/wk | mes |
-| --- | --- | --- | --- | --- | --- | --- |
-| Lutsharel Geertruida | 24 | Tottenham | 71.6 | 35 | 78 | 1.8 |
-| Hugo Guillamón | 24 | Valencia | 75.7 | 46 | 54 | 1.6 |
-| Jurriën Timber | 23 | Ajax | 91.9 | 84 | 76 | 1.0 |
-| Pierre Kalulu | 24 | Milan | 77 | 96 | 110 | 0.8 |
-| Giorgio Scalvini | 21 | Chelsea | 70.3 | 101 | 88 | 0.7 |
+| name | age | club | foot | role_pct | fee £M | wage £K/wk | mes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Lutsharel Geertruida | 24 | Tottenham | Right | 71.6 | 35 | 78 | 1.8 |
+| Hugo Guillamón | 24 | Valencia | Right | 75.7 | 46 | 54 | 1.6 |
+| Jurriën Timber | 23 | Ajax | Right | 91.9 | 84 | 76 | 1.0 |
+| Pierre Kalulu | 24 | Milan | Right | 77 | 96 | 110 | 0.8 |
+| Giorgio Scalvini | 21 | Chelsea | Right | 70.3 | 101 | 88 | 0.7 |
 
 ## 1. Lutsharel Geertruida — Tottenham
 - **Profile:** 24 yrs · D (RC), WB (R), DM · NED · Right foot · Resolute

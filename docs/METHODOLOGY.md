@@ -39,6 +39,10 @@ Each role's weights add up to 100 in absolute value. A **negative** weight means
 
 The weights are defined in `scripts/score_roles.py` (`ROLES`). That file is the source of truth, so keep this table in sync with it.
 
+**Side rules for the XI:**
+- **Wide centre-backs go by foot.** The left WCB needs a strong left foot (Left, Left Only or Either), and the right WCB a strong right foot (Right, Right Only or Either).
+- **Wing-backs go by position.** Each CWB must be listed for their flank as a WB, D or M.
+
 ## Scoring
 
 1. **Pool:** squad and scouted players with **at least 450 minutes** whose FM position matches the role. Players below 450 minutes are never scored.
@@ -54,6 +58,19 @@ The weights are defined in `scripts/score_roles.py` (`ROLES`). That file is the 
   - priced: transfer value, or asking price if the player is Not for Sale
 - **Moneyball Efficiency Score (MES)** = role percentile ÷ (fee mid-point + weekly wage × 52), with cost in £M.
 - **Shortlist:** the top 10 per role by MES. Each target is checked against the **£300M** transfer budget and the remaining room in the **£6M/week** wage budget.
+
+## Transfer-window buy plan (`audit_squad.py`)
+
+`audit_squad.py` makes at most one signing per XI slot, starting with the weakest slot. For each slot it picks the target with the best MES that:
+- passes the recruitment filters (age 18–24, 60th percentile or above, priced)
+- beats the current starter by at least 5 points
+- fits the slot's side rule
+- fits the remaining fee and wage budget
+
+The report also shows:
+- sale income, using the mid-point transfer value of every player on the Sell list
+- the wages freed by those sales
+- the net spend
 
 ## Selling and loans (squad only, using each player's best role)
 

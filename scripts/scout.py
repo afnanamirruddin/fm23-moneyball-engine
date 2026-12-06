@@ -32,8 +32,9 @@ def dossier(role):
         lines.append("**No targets pass the filters for this role.** Widen the scouting export (more players in this position).")
         return "\n".join(lines), t
 
-    summary = t.assign(fee_m=(t["cost_fee"] / 1e6).round(1), wage_k=(t["wage_per_week"] / 1e3).round(1))
-    lines += ["## Shortlist", sr.md_table(summary[["name", "age", "club", "role_pct", "fee_m", "wage_k", "mes"]]
+    summary = t.assign(fee_m=(t["cost_fee"] / 1e6).round(1), wage_k=(t["wage_per_week"] / 1e3).round(1),
+                       foot=t["uid"].map(full["preferred_foot"]))  # WCB side = matching strong foot
+    lines += ["## Shortlist", sr.md_table(summary[["name", "age", "club", "foot", "role_pct", "fee_m", "wage_k", "mes"]]
                                          .rename(columns={"fee_m": "fee £M", "wage_k": "wage £K/wk"})), ""]
 
     for n, r in enumerate(t.itertuples(), 1):

@@ -8,23 +8,23 @@
 - Recommended: **2 Sell**, **22 Loan Out**
 
 ## Best XI (current tactic, at-club players only)
-| slot | player | age | role_pct |
-| --- | --- | --- | --- |
-| SK-Su | Dennis Seimen | 19 | 100 |
-| WCB-Su (L) | João Fonseca | 18 | 78.4 |
-| BPD-Co | Piero Hincapié | 23 | 93.2 |
-| WCB-Su (R) | Álvaro Fernández | 21 | 97.3 |
-| CWB-At (L) | Fran García | 25 | 100 |
-| DM-De | Jordan Henderson | 34 | 61.2 |
-| VOL-At | Scott McTominay | 28 | 100 |
-| CWB-At (R) | Amad Diallo | 22 | 97.2 |
-| SS-At (L) | Isak Hansen-Aarøen | 20 | 78.9 |
-| SS-At (R) | Dominik Szoboszlai | 24 | 85.9 |
-| AF-At | Benjamin Šeško | 21 | 95.8 |
+| slot | player | age | foot | role_pct |
+| --- | --- | --- | --- | --- |
+| SK-Su | Dennis Seimen | 19 | Left | 100 |
+| WCB-Su (L) | Álvaro Fernández | 21 | Left | 97.3 |
+| BPD-Co | Piero Hincapié | 23 | Left | 93.2 |
+| WCB-Su (R) | João Fonseca | 18 | Right | 78.4 |
+| CWB-At (L) | Fran García | 25 | Left | 100 |
+| DM-De | Jordan Henderson | 34 | Right | 61.2 |
+| VOL-At | Scott McTominay | 28 | Right | 100 |
+| CWB-At (R) | Amad Diallo | 22 | Left | 97.2 |
+| SS-At (L) | Isak Hansen-Aarøen | 20 | Right | 78.9 |
+| SS-At (R) | Dominik Szoboszlai | 24 | Right | 85.9 |
+| AF-At | Benjamin Šeško | 21 | Right | 95.8 |
 
 ## Top 3 weakest XI positions — recruitment priorities
 1. **DM-De** — Jordan Henderson (61.2 pct)
-2. **WCB-Su (L)** — João Fonseca (78.4 pct)
+2. **WCB-Su (R)** — João Fonseca (78.4 pct)
 3. **SS-At (L)** — Isak Hansen-Aarøen (78.9 pct)
 
 Run `python scripts/scout.py <ROLE>` for each to build a shortlist.
@@ -72,5 +72,23 @@ Prospects (18–23) at the club with < 450 league minutes — need game time:
 | --- | --- | --- | --- | --- | --- |
 | Teun Koopmeiners | 26 | DM-De | 38.8 | 50,000 | 70 |
 | Matthijs de Ligt | 25 | BPD-Co | 39.2 | 125,000 | 93.3 |
+
+## Transfer window — Buy plan
+One signing per XI slot (weakest first): best Moneyball Efficiency Score among scouts aged 18–24 at ≥60th pct
+who beat the current starter by ≥5 points, within the remaining fee and wage budget. WCB side = matching strong foot.
+| slot | replaces | target | club | age | foot | role_pct | gain | fee £M | wage £/wk | mes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DM-De | Jordan Henderson (61) | João Gomes | Real Madrid | 23 | Right Only | 82.5 | 21.3 | 24.5 | 92,000 | 2.8 |
+| WCB-Su (R) | João Fonseca (78) | Jurriën Timber | Ajax | 23 | Right | 91.9 | 13.5 | 84 | 76,000 | 1.0 |
+| SS-At (L) | Isak Hansen-Aarøen (79) | Giacomo Raspadori | Napoli | 24 | Either | 84.5 | 5.6 | 74.5 | 110,000 | 1.1 |
+
+## Window balance
+| | Amount |
+| --- | --- |
+| Fees spent | £183.0M of £300M |
+| Wages added | £278,000/wk of £4,118,475/wk headroom |
+| Sale income (Sell list, value mid-point) | £140.0M |
+| Wages freed by sales | £175,000/wk |
+| **Net spend** | **£43.0M** |
 
 > Skipped: contract-expiry rules (no `Expires` column in the export).

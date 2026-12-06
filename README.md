@@ -118,7 +118,8 @@ The role weights, eligibility, thresholds and budgets are all defined at the top
 python scripts/audit_squad.py
 ```
 Re-runs `score_roles.py`, picks the best XI from players at the club, and writes:
-- `reports/squad_audit.md`: headline numbers, best XI, the 3 weakest XI positions, and the Sell, Loan Out and watch lists.
+- `reports/squad_audit.md`: headline numbers, best XI, the 3 weakest XI positions, the Sell, Loan Out and watch lists, a transfer-window buy plan, and the window balance (fees, sale income, net spend, wages).
+  - The best XI uses side rules: wide CBs by foot, wing-backs by flank.
 - `reports/squad_matrix.png`: age against best role percentile, with bubble size showing weekly wage.
 
 ### `scout.py`
