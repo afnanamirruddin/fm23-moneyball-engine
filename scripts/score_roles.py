@@ -32,7 +32,8 @@ ROLES = {
                         "hdrs_w_per90": 10, "drb_per90": 10, "pres_c_per90": 10, "pas_pct": 10, "cr_c_per90": 5}),
     "DM-De":  ({"DM"}, {"int_per90": 20, "tck_per90": 15, "poss_won_per90": 15, "pas_pct": 15,
                         "tck_r": 10, "pres_c_per90": 10, "hdrs_w_per90": 5, "poss_lost_per90": -10}),
-    "VOL-At": ({"DM", "MC"}, {"xg_per90": 20, "pres_c_per90": 15, "shot_per90": 10, "op_kp_per90": 10,
+    # Segundo Volante plays from the DM strata only (M (C)-only players don't qualify)
+    "VOL-At": ({"DM"}, {"xg_per90": 20, "pres_c_per90": 15, "shot_per90": 10, "op_kp_per90": 10,
                               "pr_passes_per90": 10, "poss_won_per90": 10, "xa_per90": 10, "dist_per90": 10,
                               "drb_per90": 5}),
     "CWB-At": ({"WBL", "WBR", "DL", "DR", "ML", "MR"},

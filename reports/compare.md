@@ -1,32 +1,33 @@
-# Ivan Ilić vs Jordan Henderson — DM-De
+# Luca Netz vs Fran García — CWB-At
 
 ![compare](compare.png)
 
-## Verdict: **SIGN**
-- Role percentile 80.6 vs 61.2 (+19.4).
+## Verdict: **PASS**
+- Role percentile 34.6 vs 100.0 (-65.4).
 - Age 18-24: resale upside.
-- Clear upgrade on the current starter.
+- Below 60th-pct target floor.
 
 ## Profile
-|  | Ivan Ilić | Jordan Henderson |
+|  | Luca Netz | Fran García |
 | --- | --- | --- |
-| Club | Atlético de Madrid | Man Utd |
-| Age | 23 | 34 |
-| Position | DM, M/AM (C) | DM, M (C) |
-| Personality | Fairly Professional | Model Citizen |
-| Mins | 1,605 | 1,090 |
-| Wage £/wk | 57,000 | 35,000 |
-| Value | 53,500,000 | 5,150,000 |
-| Role pct | 80.6 | 61.2 |
+| Club | Gladbach | Man Utd |
+| Age | 21 | 25 |
+| Position | D/WB/M (L) | D/WB/M/AM (L) |
+| Personality | Resolute | Resolute |
+| Mins | 1,165 | 630 |
+| Wage £/wk | 44,500 | 34,000 |
+| Value | 5,200,000 | 21,000,000 |
+| Role pct | 34.6 | 100 |
 
 ## Role stats (pool percentiles)
-| stat (weight) | Ivan Ilić | Jordan Henderson |
+| stat (weight) | Luca Netz | Fran García |
 | --- | --- | --- |
-| int_per90 (+20) | 75 | 67 |
-| tck_per90 (+15) | 80 | 90 |
-| poss_won_per90 (+15) | 78 | 53 |
-| pas_pct (+15) | 25 | 79 |
-| tck_r (+10) | 42 | 12 |
-| pres_c_per90 (+10) | 98 | 63 |
-| hdrs_w_per90 (+5) | 59 | 71 |
-| poss_lost_per90 (-10) | 70 | 31 |
+| xa_per90 (+20) | 24 | 100 |
+| cr_c_per90 (+15) | 60 | 100 |
+| drb_per90 (+15) | 29 | 95 |
+| pr_passes_per90 (+10) | 77 | 54 |
+| ch_c_per90 (+10) | 5 | 99 |
+| sprints_per90 (+10) | 82 | 93 |
+| pres_c_per90 (+10) | 64 | 37 |
+| cr_c_per_a (+5) | 21 | 91 |
+| tck_per90 (+5) | 65 | 93 |

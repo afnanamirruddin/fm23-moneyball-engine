@@ -33,16 +33,16 @@ uid,source,role,role_score,role_pct,pool_size,name,age,position,club,mins,wage_p
 29179717,scouting,SS-At,0.19,64.8,142,Pedro Neto,24.0,"AM (RLC), ST (C)",Wolves,2169.0,145000.0,99000000.0,106.54,0.608
 13200568,scouting,SS-At,0.183,63.4,142,Mohammed Kudus,24.0,"M/AM (C), ST (C)",Ajax,1618.0,62000.0,120500000.0,123.724,0.512
 89056845,scouting,SS-At,0.287,72.5,142,Ferran Torres,24.0,"M (R), AM (RLC), ST (C)",Barcelona,1848.0,130000.0,142000000.0,148.76,0.487
-16254093,scouting,VOL-At,0.529,83.7,135,Luka Sučić,22.0,"M (C), AM (RC)",Red Bull Salzburg,1090.0,21000.0,16000000.0,17.092,4.897
-67276127,scouting,VOL-At,0.416,77.8,135,Nico,23.0,"DM, M/AM (C)",Barcelona,1149.0,23000.0,21750000.0,22.946,3.391
-37061602,scouting,VOL-At,0.567,85.2,135,Orkun Kökçü,24.0,"DM, M/AM (C)",Feyenoord,1949.0,11250.0,32000000.0,32.585,2.615
-53167331,scouting,VOL-At,0.575,86.7,135,Tobias Gulliksen,21.0,M/AM (LC),Nice,1764.0,8750.0,50000000.0,50.455,1.718
-75045691,scouting,VOL-At,0.354,74.1,135,Marcelino Núñez,24.0,M/AM (C),Norwich,1908.0,57000.0,45000000.0,47.964,1.545
-62201068,scouting,VOL-At,0.318,71.9,135,Ivan Ilić,23.0,"DM, M/AM (C)",Atlético de Madrid,1605.0,57000.0,53500000.0,56.464,1.273
-14229525,scouting,VOL-At,0.42,79.3,135,Enzo Fernández,23.0,"DM, M/AM (C)",Benfica,1955.0,89000.0,66000000.0,70.628,1.123
-72051281,scouting,VOL-At,0.707,94.8,135,Giovanni Reyna,22.0,M/AM (LC),Dortmund,1934.0,69000.0,82000000.0,85.588,1.108
-27156352,scouting,VOL-At,0.694,92.6,135,Maurits Kjærgaard,21.0,"M/AM (C), ST (C)",Tottenham,2116.0,87000.0,91000000.0,95.524,0.969
-28109599,scouting,VOL-At,0.738,96.3,135,Emile Smith Rowe,24.0,"M (C), AM (RLC)",Arsenal,1857.0,130000.0,96000000.0,102.76,0.937
+67276127,scouting,VOL-At,0.542,86.4,103,Nico,23.0,"DM, M/AM (C)",Barcelona,1149.0,23000.0,21750000.0,22.946,3.765
+37061602,scouting,VOL-At,0.729,91.3,103,Orkun Kökçü,24.0,"DM, M/AM (C)",Feyenoord,1949.0,11250.0,32000000.0,32.585,2.802
+62201068,scouting,VOL-At,0.417,79.6,103,Ivan Ilić,23.0,"DM, M/AM (C)",Atlético de Madrid,1605.0,57000.0,53500000.0,56.464,1.41
+14229525,scouting,VOL-At,0.539,85.4,103,Enzo Fernández,23.0,"DM, M/AM (C)",Benfica,1955.0,89000.0,66000000.0,70.628,1.209
+86078360,scouting,VOL-At,0.377,77.7,103,Moisés Caicedo,23.0,"DM, M (C)",Tottenham,1937.0,78000.0,78500000.0,82.556,0.941
+37063644,scouting,VOL-At,0.316,72.8,103,Jurriën Timber,23.0,"D (RLC), WB (R), DM",Ajax,1907.0,76000.0,84000000.0,87.952,0.828
+49038952,scouting,VOL-At,0.53,84.5,103,Khephren Thuram,23.0,"DM, M (C)",Nice,2262.0,72000.0,99000000.0,102.744,0.822
+83174762,scouting,VOL-At,0.338,74.8,103,Vitinha,24.0,"DM, M (C)",Paris Saint-Germain,1577.0,79000.0,101500000.0,105.608,0.708
+2000049413,scouting,VOL-At,0.865,97.1,103,Gavi,20.0,"DM, M/AM (C)",Barcelona,2073.0,190000.0,133000000.0,142.88,0.68
+29232937,scouting,VOL-At,0.214,67.0,103,Jude Bellingham,21.0,"DM, M/AM (C)",Dortmund,1931.0,63000.0,103000000.0,106.276,0.63
 37064720,scouting,WCB-Su,0.22,71.6,74,Lutsharel Geertruida,24.0,"D (RC), WB (R), DM",Tottenham,1873.0,78000.0,35000000.0,39.056,1.833
 67258817,scouting,WCB-Su,0.239,75.7,74,Hugo Guillamón,24.0,"D (C), DM, M (C)",Valencia,1700.0,54000.0,46000000.0,48.808,1.551
 37063644,scouting,WCB-Su,0.544,91.9,74,Jurriën Timber,23.0,"D (RLC), WB (R), DM",Ajax,1907.0,76000.0,84000000.0,87.952,1.045

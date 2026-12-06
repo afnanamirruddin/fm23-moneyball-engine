@@ -41,7 +41,7 @@ Prospects (≤23) below the 40th percentile in their best role:
 | name | age | club | best_role | best_role_pct | mins |
 | --- | --- | --- | --- | --- | --- |
 | Leny Yoro | 19 | APOEL | BPD-Co | 4.1 | 720 |
-| João Neves | 20 | Montpellier | VOL-At | 13.3 | 1,179 |
+| João Neves | 20 | Montpellier | VOL-At | 17.5 | 1,179 |
 | Nico Paz | 20 | Man Utd | SS-At | 27.5 | 456 |
 
 Prospects (18–23) at the club with < 450 league minutes — need game time:

@@ -32,7 +32,7 @@ Each role's weights add up to 100 in absolute value. A **negative** weight means
 | BPD-Co | D (C) | pr_passes_per90 20, pas_pct 15, int_per90 15, hdrs_w_per90 10, hdr_pct 10, tck_r 10, clr_per90 5, blk_per90 5, poss_lost_per90 −10 |
 | WCB-Su | D (C) | tck_per90 15, int_per90 15, pr_passes_per90 15, tck_r 10, hdrs_w_per90 10, drb_per90 10, pres_c_per90 10, pas_pct 10, cr_c_per90 5 |
 | DM-De | DM | int_per90 20, tck_per90 15, poss_won_per90 15, pas_pct 15, tck_r 10, pres_c_per90 10, hdrs_w_per90 5, poss_lost_per90 −10 |
-| VOL-At | DM, M (C) | xg_per90 20, pres_c_per90 15, shot_per90 10, op_kp_per90 10, pr_passes_per90 10, poss_won_per90 10, xa_per90 10, dist_per90 10, drb_per90 5 |
+| VOL-At | DM (the Volante plays from the DM strata) | xg_per90 20, pres_c_per90 15, shot_per90 10, op_kp_per90 10, pr_passes_per90 10, poss_won_per90 10, xa_per90 10, dist_per90 10, drb_per90 5 |
 | CWB-At | WB/D/M (L or R) | xa_per90 20, cr_c_per90 15, drb_per90 15, pr_passes_per90 10, ch_c_per90 10, sprints_per90 10, pres_c_per90 10, cr_c_per_a 5, tck_per90 5 |
 | SS-At | AM (L/C/R), ST (C) | xg_per90 25, pres_c_per90 15, gls_per90 10, sht_per90 10, xg_per_shot_pct 10, xa_per90 10, ch_c_per90 10, drb_per90 10 |
 | AF-At | ST (C) | xg_per90 25, gls_per90 15, conv_pct 10, sht_per90 10, xg_per_shot_pct 10, sprints_per90 10, pres_c_per90 10, drb_per90 10 |
