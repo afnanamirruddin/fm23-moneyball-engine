@@ -1,5 +1,7 @@
 # FM23 Director of Football Toolkit
 
+[![tests](https://github.com/afnanamirruddin/fm23-moneyball-engine/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanamirruddin/fm23-moneyball-engine/actions/workflows/tests.yml)
+
 A data-driven recruitment and squad-planning toolkit for **Football Manager 2023**. It turns FM's HTML exports into clean datasets. Players are scored against the roles of a specific tactic, and the toolkit produces squad audits, scouting dossiers and head-to-head comparisons. Every number comes from a reproducible Python script.
 
 Built for a Manchester United save running a **3-4-2-1** with a high press, short build-up and runners into the box. Role weights and rules are in [docs/METHODOLOGY.md](docs/METHODOLOGY.md).
@@ -179,3 +181,7 @@ A typical transfer window:
   - the "under 18 months left" selling trigger
 - **Small goalkeeper pool.** About 20 keepers pass the minutes threshold, so SK-Su percentiles are noisy.
 - **Output only, not attributes.** Percentiles are relative to the exported pool. The toolkit measures what players produce, not their FM attributes or potential.
+
+---
+
+© Afnan Amirruddin. All rights reserved. Shared for viewing and learning.

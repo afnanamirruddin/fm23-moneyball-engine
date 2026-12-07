@@ -1,0 +1,27 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Self-checks
+        working-directory: scripts
+        run: |
+          for m in parse_fm score_roles audit_squad compare vol_benchmarks; do
+            python -c "import $m; $m._self_check(); print('$m ok')"
+          done
+      - name: Run the pipeline on the committed CSVs
+        run: |
+          python scripts/score_roles.py
+          python scripts/audit_squad.py
+          python scripts/vol_benchmarks.py
+          python scripts/scout.py VOL-At
