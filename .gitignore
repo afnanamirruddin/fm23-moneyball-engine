@@ -1,7 +1,3 @@
-# Private working notes / local tooling
-CLAUDE.md
-.claude/
-
 # Raw Football Manager exports (regenerate the clean CSVs with scripts/parse_fm.py)
 data/*.html
 
