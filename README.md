@@ -117,7 +117,7 @@ The role weights, eligibility, thresholds and budgets are all defined at the top
 ```powershell
 python scripts/audit_squad.py
 ```
-Re-runs `score_roles.py`, picks the best XI from players at the club, and writes:
+Re-runs `score_roles.py` and picks the best XI from players at the club: the combination with the highest total role percentile, where each player fills at most one slot. It then writes:
 - `reports/squad_audit.md`: headline numbers, best XI, the 3 weakest XI positions, the Sell, Loan Out and watch lists, a transfer-window buy plan, and the window balance (fees, sale income, net spend, wages).
   - The best XI uses side rules: wide CBs by foot, wing-backs by flank.
 - `reports/squad_matrix.png`: age against best role percentile, with bubble size showing weekly wage.
@@ -178,5 +178,4 @@ A typical transfer window:
   - the "contract expiring in under 12 months" recruitment priority
   - the "under 18 months left" selling trigger
 - **Small goalkeeper pool.** About 20 keepers pass the minutes threshold, so SK-Su percentiles are noisy.
-- **Greedy XI selection.** The best XI is chosen greedily. Each slot gets the best remaining player, which isn't guaranteed to be the best overall combination.
 - **Output only, not attributes.** Percentiles are relative to the exported pool. The toolkit measures what players produce, not their FM attributes or potential.

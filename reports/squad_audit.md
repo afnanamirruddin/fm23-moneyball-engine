@@ -14,18 +14,18 @@
 | WCB-Su (L) | Álvaro Fernández | 21 | Left | 97.3 |
 | BPD-Co | Piero Hincapié | 23 | Left | 93.2 |
 | WCB-Su (R) | João Fonseca | 18 | Right | 78.4 |
-| CWB-At (L) | Fran García | 25 | Left | 100 |
-| DM-De | Jordan Henderson | 34 | Right | 61.2 |
-| VOL-At | Scott McTominay | 28 | Right | 100 |
+| CWB-At (L) | João Cancelo | 30 | Right | 96.3 |
+| DM-De | Scott McTominay | 28 | Right | 99 |
+| VOL-At | Isak Hansen-Aarøen | 20 | Right | 99 |
 | CWB-At (R) | Amad Diallo | 22 | Left | 97.2 |
-| SS-At (L) | Isak Hansen-Aarøen | 20 | Right | 78.9 |
-| SS-At (R) | Dominik Szoboszlai | 24 | Right | 85.9 |
+| SS-At (L) | Dominik Szoboszlai | 24 | Right | 85.9 |
+| SS-At (R) | Fran García | 25 | Left | 88.7 |
 | AF-At | Benjamin Šeško | 21 | Right | 95.8 |
 
 ## Top 3 weakest XI positions — recruitment priorities
-1. **DM-De** — Jordan Henderson (61.2 pct)
-2. **WCB-Su (R)** — João Fonseca (78.4 pct)
-3. **SS-At (L)** — Isak Hansen-Aarøen (78.9 pct)
+1. **WCB-Su (R)** — João Fonseca (78.4 pct)
+2. **SS-At (L)** — Dominik Szoboszlai (85.9 pct)
+3. **SS-At (R)** — Fran García (88.7 pct)
 
 Run `python scripts/scout.py <ROLE>` for each to build a shortlist.
 
@@ -78,17 +78,16 @@ One signing per XI slot (weakest first): best Moneyball Efficiency Score among s
 who beat the current starter by ≥5 points, within the remaining fee and wage budget. WCB side = matching strong foot.
 | slot | replaces | target | club | age | foot | role_pct | gain | fee £M | wage £/wk | mes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DM-De | Jordan Henderson (61) | João Gomes | Real Madrid | 23 | Right Only | 82.5 | 21.3 | 24.5 | 92,000 | 2.8 |
 | WCB-Su (R) | João Fonseca (78) | Jurriën Timber | Ajax | 23 | Right | 91.9 | 13.5 | 84 | 76,000 | 1.0 |
-| SS-At (L) | Isak Hansen-Aarøen (79) | Giacomo Raspadori | Napoli | 24 | Either | 84.5 | 5.6 | 74.5 | 110,000 | 1.1 |
+| SS-At (L) | Dominik Szoboszlai (86) | Bukayo Saka | Arsenal | 23 | Left | 93.7 | 7.8 | 119 | 195,000 | 0.7 |
 
 ## Window balance
 | | Amount |
 | --- | --- |
-| Fees spent | £183.0M of £300M |
-| Wages added | £278,000/wk of £4,118,475/wk headroom |
+| Fees spent | £203.0M of £300M |
+| Wages added | £271,000/wk of £4,118,475/wk headroom |
 | Sale income (Sell list, value mid-point) | £140.0M |
 | Wages freed by sales | £175,000/wk |
-| **Net spend** | **£43.0M** |
+| **Net spend** | **£63.0M** |
 
 > Skipped: contract-expiry rules (no `Expires` column in the export).

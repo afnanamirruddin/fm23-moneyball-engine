@@ -7,7 +7,9 @@ from datetime import date
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import numpy as np
 import pandas as pd
+from scipy.optimize import linear_sum_assignment
 
 import score_roles as sr
 
@@ -34,17 +36,25 @@ def fits_slot(c, role, side):
 
 
 def best_xi(cands):
-    """Greedy: fill the highest role-percentile (player, slot) pairs first.
-    shortcut: greedy, not optimal assignment; upgrade to scipy linear_sum_assignment if XIs look odd."""
-    pairs = []
-    for i, (role, side) in enumerate(SLOTS):
-        pairs += [(r.role_pct, i, r.uid) for r in fits_slot(cands, role, side).itertuples()]
-    xi, used = {}, set()
-    for pct, i, uid in sorted(pairs, reverse=True):
-        if i not in xi and uid not in used:
-            xi[i] = (uid, pct)
-            used.add(uid)
-    return xi
+    """Optimal assignment: the XI with the highest total role percentile (each player in at most one slot).
+    Returns {slot_index: (uid, role_pct)}; a slot nobody can play is left out."""
+    uids = list(dict.fromkeys(cands["uid"]))
+    row = {u: i for i, u in enumerate(uids)}
+    m = np.full((len(uids), len(SLOTS)), -1e3)  # -1e3 = can't play this slot
+    for j, (role, side) in enumerate(SLOTS):
+        for r in fits_slot(cands, role, side).itertuples():
+            m[row[r.uid], j] = r.role_pct
+    rows, cols = linear_sum_assignment(m, maximize=True)
+    return {j: (uids[i], m[i, j]) for i, j in zip(rows, cols) if m[i, j] >= 0}
+
+
+def _self_check():
+    # Greedy would put A at VOL (100) and leave DM to B (61); optimal is A at DM (99) + C at VOL (94).
+    c = pd.DataFrame({"uid": [1, 1, 2, 3], "role": ["VOL-At", "DM-De", "DM-De", "VOL-At"],
+                      "role_pct": [100, 99, 61, 94], "pos_set": [{"DM"}] * 4, "preferred_foot": ["Right"] * 4})
+    xi = best_xi(c)
+    dm, vol = SLOTS.index(("DM-De", None)), SLOTS.index(("VOL-At", None))
+    assert xi[dm][0] == 1 and xi[vol][0] == 3, xi
 
 
 def buy_plan(xi_df, targets, fee_room, wage_room):
@@ -72,6 +82,7 @@ def buy_plan(xi_df, targets, fee_room, wage_room):
 
 
 def main():
+    _self_check()
     sr.main()  # refresh role_scores / sell_flags from the latest clean CSVs
     print("\n--- squad audit ---")
     df = sr.load()
