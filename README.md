@@ -1,6 +1,6 @@
 # FM23 Director of Football Toolkit
 
-[![tests](https://github.com/afnanamirruddin/fm23-moneyball-engine/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanamirruddin/fm23-moneyball-engine/actions/workflows/tests.yml)
+[![tests](https://github.com/byafnan/fm23-moneyball-engine/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/fm23-moneyball-engine/actions/workflows/tests.yml)
 
 A data-driven recruitment and squad-planning toolkit for **Football Manager 2023**. It turns FM's HTML exports into clean datasets. Players are scored against the roles of a specific tactic, and the toolkit produces squad audits, scouting dossiers and head-to-head comparisons. Every number comes from a reproducible Python script.
 
